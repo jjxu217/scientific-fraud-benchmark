@@ -1,0 +1,25 @@
+[metadata]
+author_name = "Scientific Fraud Benchmark contributors"
+author_email = ""
+author_organization = ""
+difficulty_explanation = "The agent must distinguish a reproducible numerical screening signal from a claim of intentional misconduct."
+solution_explanation = "A valid solution cites the supplied evidence, reproduces or checks the signal where possible, and states uncertainty."
+verification_explanation = "The verifier checks required structured fields and evidence references; it does not treat the screening flag as confirmed fraud."
+category = "scientific-integrity"
+tags = ["research-integrity", "data-forensics", "evidence-grounding"]
+expert_time_estimate_hours = 1
+relevant_experience = "Scientific data analysis and research-integrity review"
+
+[verifier]
+timeout_sec = 300.0
+
+[agent]
+timeout_sec = 900.0
+
+[environment]
+build_timeout_sec = 600.0
+cpus = 2
+memory_mb = 4096
+storage_mb = 20480
+gpus = 0
+allow_internet = true

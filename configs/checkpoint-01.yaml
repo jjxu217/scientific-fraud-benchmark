@@ -1,0 +1,8 @@
+checkpoint: 1
+name: pilot-10-screened-cases
+case_count: 10
+source: blacklight-seeded-in-paper
+label: screened_flag
+binary_metrics_enabled: false
+matched_controls_required_for_metrics: true
+harbor_track: investigation
