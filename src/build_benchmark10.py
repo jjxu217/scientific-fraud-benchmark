@@ -73,6 +73,25 @@ def main() -> None:
         if len(controls) == len(positives):
             break
 
+    # If an exact journal/year match is unavailable, fill from the same
+    # Europe PMC biomedical corpus and nearby publication years. The fallback
+    # remains explicitly marked as an unflagged control, not as proven clean.
+    if len(controls) < len(positives):
+        fallback_hits = search("PUB_YEAR:[2025 TO 2026] AND HAS_ABSTRACT:Y", page_size=100)
+        for hit in fallback_hits:
+            meta = normalized(hit)
+            title = meta["title"].lower()
+            if not meta["doi"] or meta["doi"] in FLAGGED_DOIS:
+                continue
+            if any(meta["doi"] == item["doi"] for item in controls):
+                continue
+            if any(word in title for word in ("correction", "retraction", "expression of concern")):
+                continue
+            meta.update({"matched_to_journal": "Europe PMC nearby-year fallback", "matched_to_year": 2026, "screening_summary": ""})
+            controls.append(meta)
+            if len(controls) == len(positives):
+                break
+
     if len(positives) != 5 or len(controls) != 5:
         raise RuntimeError(f"expected 5 positives and 5 controls, got {len(positives)} and {len(controls)}")
 
