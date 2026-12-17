@@ -10,7 +10,7 @@ data/raw/*
 data/processed/*
 !data/raw/.gitkeep
 !data/processed/.gitkeep
-!data/processed/pilot-10.jsonl
+!data/processed/screened-*.jsonl
 
 # Generated outputs
 reports/
