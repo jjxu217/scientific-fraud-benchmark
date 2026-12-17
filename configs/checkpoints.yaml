@@ -1,0 +1,19 @@
+checkpoints:
+  - id: 01
+    cases: 10
+    artifact: data/processed/pilot-10.jsonl
+    status: screened_candidates
+  - id: 02
+    cases: 50
+    artifact: data/processed/screened-50.jsonl
+    status: screened_candidates
+  - id: 03
+    cases: 100
+    artifact: data/processed/screened-100.jsonl
+    status: screened_candidates
+  - id: 04
+    cases: 500
+    artifact: data/processed/screened-500.jsonl
+    status: screened_candidates
+metrics_enabled: false
+reason: "The current source is an unadjudicated screening list without matched controls."
