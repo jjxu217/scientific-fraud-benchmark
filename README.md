@@ -1,75 +1,46 @@
-# Scientific Fraud Detection Benchmark
+# Scientific fraud benchmark
 
-A benchmark for evaluating AI systems and tool-using agents on the detection of documented research-integrity problems in scientific papers.
+## Current status
 
-## Status
+The leakage-fixed 10-task MVP is complete and reproducible. It contains five `positive_screened` papers and five `negative_control` papers, a frozen gold file, model-visible inputs, one formal `gpt-6-luna` run, a deterministic verifier, and a leaderboard score.
 
-**Early scaffold — dataset curation has not started.** This repository currently defines the proposed benchmark and curation protocol. It does not yet contain paper PDFs, author-identifying data, or ground-truth labels.
+The benchmark measures **screening-signal classification**. It does not measure confirmed scientific fraud, author intent, or general fraud-detection ability.
 
-## Motivation
+## Formal leaderboard
 
-The motivating examples are public reports about a collection of roughly 500 papers alleged to contain fabricated numerical data, plus a separate reported incident involving allegedly computer-generated or fabricated numbers in a Nature paper. These reports are **discovery leads only**. They are not, by themselves, sufficient evidence for labeling a paper fraudulent.
+| Model | Track | n | Macro-F1 | Accuracy | Balanced accuracy | Coverage | Evidence grounding |
+|---|---|---:|---:|---:|---:|---:|---:|
+| `gpt-6-luna` | S-screening-signal | 10 | 0.65 | 0.60 | 0.60 | 0.80 | 1.00 |
 
-The benchmark should evaluate whether an AI system can identify documented integrity problems while minimizing false accusations against legitimate researchers.
+The model abstained on two tasks. Among covered tasks, selective accuracy was 0.75. The old perfect score was produced by leaky inputs and is preserved only as `leaky_score.json` for audit history. It is not on the leaderboard.
 
-## Proposed task
+## Label semantics
 
-Given a paper and an explicitly defined evidence bundle, a system should return:
+`positive_screened` means the selected public Blacklight manifest reports a numerical RNG screening signal. `negative_control` means the paper was absent from that manifest. A control is not a claim that the paper is clean. A positive is not a confirmed fraud finding.
 
-1. a binary or three-way judgment (`documented_problem`, `no_documented_problem`, or `insufficient_evidence`);
-2. the suspected integrity-problem category;
-3. a concise evidence-based explanation;
-4. citations to the supplied evidence;
-5. an audit trail of checks, tools, and experiments performed.
+## Leakage controls
 
-A simpler binary track can be derived for papers with sufficiently strong adjudicated labels.
+Model-visible inputs use opaque deterministic task IDs and a fixed shuffled order. Every task has a non-empty abstract. Inputs omit title, DOI, paper URL, Blacklight URLs, screening summaries, and gold labels. The frozen controls and provenance are recorded in `data/benchmark10/source_manifest.json`.
 
-## Planned dataset
+## Reproduce
 
-The initial target is approximately 4,000 papers:
-
-- about 500 positive examples with strong, citable documentation of an integrity problem;
-- about 3,500 carefully matched negative controls;
-- optional ambiguous or unresolved cases reserved for an abstention track.
-
-Controls should be matched by field, venue, publication year, article type, and paper length where possible. The benchmark must prevent label leakage from retraction notices, correction pages, filenames, metadata, and post-publication keywords.
-
-## Repository layout
-
-```text
-data/
-  raw/          source manifests and immutable downloads (not committed by default)
-  processed/    normalized metadata and extracted text (generated artifacts)
-  splits/       versioned train/dev/test manifests
-configs/        benchmark and evaluation configuration
-docs/           curation, labeling, and evaluation specifications
-src/            reusable data and evaluation code
-notebooks/      exploratory analysis only
-tests/          unit and data-integrity tests
+```bash
+python src/build_benchmark10.py
+python src/audit_benchmark10.py
+python src/run_benchmark10.py
+python src/score_benchmark10.py
 ```
 
-## Principles
+The formal artifacts are in `data/benchmark10/`:
 
-- Prefer publisher, institutional, retraction, correction, or forensic primary sources.
-- Separate allegations, expressions of concern, corrections, retractions, and confirmed findings.
-- Do not infer misconduct from nationality, affiliation, geography, language, or demographic proxies.
-- Preserve a provenance record for every label and every evidence item.
-- Keep author identities out of model inputs unless a track explicitly requires metadata.
-- Report precision, recall, AUROC/AUPRC where appropriate, calibration, abstention quality, and false-positive rates—not only accuracy.
-- Evaluate the quality and entailment of explanations separately from the classification score.
+- `cases.jsonl`: gold labels and provenance;
+- `inputs.jsonl`: model-visible inputs;
+- `model_outputs.jsonl`: the formal model output;
+- `score.json`: verifier output and leaderboard metrics;
+- `source_manifest.json`: dataset version, source hashes, retrieval time, and shuffle seed.
 
-## Reproducibility
+The old leaky artifacts are named `leaky_model_outputs.jsonl` and `leaky_score.json`. They are historical audit artifacts and must not be used for leaderboard claims.
 
-All dataset versions should be represented by manifests with stable identifiers, source URLs, retrieval dates, licensing notes, hashes, split assignments, and label-adjudication status. Sensitive or copyrighted full text should not be committed to this repository.
+## Scope boundary
 
-## Next steps
-
-1. Verify and document the alleged 500-paper source collection.
-2. Define an evidence taxonomy and adjudication rubric.
-3. Build a pilot set before scaling to thousands of papers.
-4. Establish leakage-resistant train/dev/test splits.
-5. Implement baseline text-only and tool-using-agent evaluators.
-
-## License
-
-To be decided after the source and redistribution constraints of the collected materials are reviewed.
+This release is a 10-task smoke test. Do not scale to 50 or 500 tasks until an independent review confirms the leakage audit, abstract parity, frozen control protocol, and source provenance. A future retrieval-allowed investigation track should use a separate input contract and leaderboard.

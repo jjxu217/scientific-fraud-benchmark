@@ -1,61 +1,36 @@
-# Evaluation plan v0
+# Track S evaluation plan
 
-## Tracks
+## Task semantics
 
-### Track A: classification
+Track S is a fixed-bundle classification task. The gold distinction is `positive_screened` versus `negative_control`. A positive means that the selected Blacklight manifest reports a numerical screening signal. A control means that the paper is absent from that manifest. These labels are not confirmed-fraud findings.
 
-Input: a paper and the permitted evidence bundle.
+The formal MVP input contains an opaque task ID, journal, year, and abstract. Title, DOI, URL, screening summary, and gold fields are withheld. The run is therefore an abstract/metadata-only baseline, not an investigation track.
 
-Output: a judgment and confidence score.
+## Leakage audit
 
-Primary metrics:
+`src/audit_benchmark10.py` must pass before a model run. It checks the exact ten-case set, five-five label balance, opaque IDs, shuffled order, non-empty abstracts for both classes, and absence of label-bearing keys or manifest retrieval fields.
 
-- precision, recall, F1;
-- AUROC and AUPRC for scored predictions;
-- false-positive rate on matched controls;
-- calibration error and Brier score;
-- performance by discipline, year, venue, and problem category.
+The builder freezes controls and provenance in `cases.jsonl` and `source_manifest.json`. No scorer or evaluation step performs a live Europe PMC control search.
 
-### Track B: investigation
+## Output and verification
 
-Input: a paper plus permitted tools and evidence sources.
+A valid output has one row per known case and uses one of three predictions: `positive_screened`, `negative_control`, or `abstain`. It includes normalized probabilities for all three values, confidence in `[0,1]`, evidence strings, a reason, model ID, and dataset version.
 
-Output: judgment, claims, cited evidence, checks performed, and limitations.
+The verifier rejects unknown, duplicate, missing, or extra case IDs. It rejects invalid probabilities, confidence values, prediction enums, evidence types, model metadata, and dataset versions. It reports evidence quote grounding separately by checking exact occurrence in the supplied abstract.
 
-Additional metrics:
+## Leaderboard rubric
 
-- evidence citation precision and recall;
-- claim-evidence entailment;
-- correctness of problem-category attribution;
-- reproducibility of reported checks;
-- abstention quality;
-- tool efficiency and cost.
+The primary metric is macro-F1 over the two non-abstain labels. Abstentions count as errors for this metric. The leaderboard also reports accuracy, balanced accuracy, per-class precision/recall/F1, confusion matrix, coverage, abstention rate, selective accuracy, Brier score, log loss, invalid rate, and evidence-grounding rate.
 
-## Label policy
+The leaderboard names the task `screening-signal classification`. It does not use the phrase fraud-detection accuracy. Explanation quality is not inferred from a free-text reason.
 
-A paper should not receive a positive ground-truth label solely because an AI system, social-media post, anonymous allegation, or unexplained statistical anomaly flags it. Positive labels require a documented evidence threshold defined during adjudication. Cases that do not meet the threshold should remain ambiguous or be excluded from the binary track.
+## Reproduction command
 
-## Leakage controls
+```bash
+python src/build_benchmark10.py
+python src/audit_benchmark10.py
+python src/run_benchmark10.py
+python src/score_benchmark10.py
+```
 
-Before release, inspect every input artifact for:
-
-- retraction, correction, or expression-of-concern text;
-- publisher status fields and obvious label-bearing filenames;
-- post-publication commentary and investigation language;
-- URLs or metadata that encode the label;
-- duplicated versions across train and test;
-- near-duplicate papers from the same investigation.
-
-Keep a private audit copy of removed leakage indicators so the release process is reproducible.
-
-## Baselines
-
-The pilot should include:
-
-1. a majority-class baseline;
-2. TF-IDF plus logistic regression;
-3. a frozen language-model classifier;
-4. a retrieval-augmented classifier with no external actions;
-5. a tool-using agent with a fixed tool budget.
-
-No baseline should be described as proving that a paper is fraudulent; the benchmark measures detection of documented integrity problems under the stated evidence protocol.
+The ten-task release is a smoke test. Expansion to 50 or 500 tasks requires another leakage audit and a review of abstract availability, frozen control selection, source hashes, and retrieval permissions.

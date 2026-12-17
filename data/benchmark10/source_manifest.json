@@ -1,0 +1,11 @@
+{
+  "track": "S-screening-signal",
+  "dataset_version": "benchmark10-track-s-v1",
+  "retrieved_at": "2026-12-17T20:53:48Z",
+  "blacklight_manifest_url": "https://blacklight.science/posts/papers-report-rng-data",
+  "blacklight_manifest_sha256": "e3e8f749368f246dc2849d1832fab01243cd6bd5a6326f4858973cc1f66f2b69",
+  "positive_source_sha256": "e3e8f749368f246dc2849d1832fab01243cd6bd5a6326f4858973cc1f66f2b69",
+  "control_selection": "Europe PMC query frozen into cases.jsonl; deterministic seed 20261217",
+  "input_order_seed": 20261217,
+  "task_count": 10
+}

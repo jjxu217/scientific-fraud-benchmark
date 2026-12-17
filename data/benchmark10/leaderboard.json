@@ -1,0 +1,19 @@
+{
+  "leaderboard": [
+    {
+      "model": "gpt-6-luna",
+      "track": "S-screening-signal",
+      "dataset_version": "benchmark10-track-s-v1",
+      "n": 10,
+      "macro_f1": 0.6500000000000001,
+      "accuracy": 0.6,
+      "balanced_accuracy": 0.6000000000000001,
+      "coverage": 0.8,
+      "abstention_rate": 0.2,
+      "selective_accuracy": 0.75,
+      "brier_score": 0.27090000000000003,
+      "log_loss": 0.8362801961160737,
+      "evidence_grounding_rate": 1.0
+    }
+  ]
+}

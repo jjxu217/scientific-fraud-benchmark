@@ -1,0 +1,38 @@
+{
+  "benchmark": "scientific-fraud-benchmark-mvp-10",
+  "model": "gpt-6-luna",
+  "n": 10,
+  "accuracy": 1.0,
+  "balanced_accuracy": 1.0,
+  "macro_f1": 1.0,
+  "abstention_rate": 0.0,
+  "confusion_matrix": {
+    "positive_screened": {
+      "positive_screened": 5,
+      "negative_control": 0,
+      "abstain": 0
+    },
+    "negative_control": {
+      "positive_screened": 0,
+      "negative_control": 5,
+      "abstain": 0
+    }
+  },
+  "per_class": {
+    "positive_screened": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "negative_control": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  },
+  "prediction_counts": {
+    "positive_screened": 5,
+    "negative_control": 5
+  },
+  "label_semantics": "positive_screened vs negative_control; not confirmed fraud detection"
+}
