@@ -14,6 +14,10 @@ The benchmark measures **screening-signal classification**. It does not measure 
 
 The model abstained on two tasks. Among covered tasks, selective accuracy was 0.75. The old perfect score was produced by leaky inputs and is preserved only as `leaky_score.json` for audit history. It is not on the leaderboard.
 
+## Diagnostic figure
+
+The Nature-style four-panel diagnostic figure shows the main failure mode: all abstentions occur on `positive_screened` cases, positive recall is `0.40` versus `0.80` for controls, and exact evidence grounding (`1.00`) does not imply correct classification (`0.60`). See [the figure notes](figures/benchmark10_diagnostic_notes.md) and the [PNG figure](figures/output/benchmark10_diagnostic_figure.png).
+
 ## Label semantics
 
 `positive_screened` means the selected public Blacklight manifest reports a numerical RNG screening signal. `negative_control` means the paper was absent from that manifest. A control is not a claim that the paper is clean. A positive is not a confirmed fraud finding.

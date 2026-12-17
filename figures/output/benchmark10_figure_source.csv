@@ -1,0 +1,11 @@
+task,case_id,gold,prediction,confidence,p_positive,p_negative,p_abstain,abstract_chars,evidence_quotes,grounded_quotes,correct
+T01,task-d68d51d113e6,positive_screened,positive_screened,0.64,0.64,0.18,0.18,2127,2,2,True
+T02,task-cdd8e012f29e,negative_control,negative_control,0.62,0.18,0.62,0.2,1844,2,2,True
+T03,task-52d4d0120a7b,negative_control,negative_control,0.74,0.16,0.74,0.1,1622,1,1,True
+T04,task-bdf5ffb76fc9,negative_control,negative_control,0.82,0.08,0.82,0.1,1442,2,2,True
+T05,task-fe598df89dc5,positive_screened,abstain,0.6,0.2,0.2,0.6,1358,0,0,False
+T06,task-af76bf011f5a,positive_screened,negative_control,0.72,0.18,0.72,0.1,1523,1,1,False
+T07,task-9396a44a7281,positive_screened,positive_screened,0.62,0.62,0.23,0.15,1313,2,2,True
+T08,task-13f949c1b663,negative_control,negative_control,0.94,0.03,0.94,0.03,1626,2,2,True
+T09,task-588cd3cd9e53,negative_control,positive_screened,0.78,0.78,0.14,0.08,994,3,3,False
+T10,task-f25d6bd6e92f,positive_screened,abstain,0.34,0.33,0.33,0.34,1390,1,1,False
