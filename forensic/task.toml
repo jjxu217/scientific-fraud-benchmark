@@ -1,0 +1,16 @@
+version = "1.0"
+[metadata]
+category = "scientific-integrity"
+tags = ["table-audit", "public-dev"]
+max_tool_calls = 40
+[agent]
+timeout_sec = 1800.0
+[verifier]
+timeout_sec = 300.0
+[environment]
+build_timeout_sec = 600.0
+cpus = 4
+memory_mb = 16384
+storage_mb = 20480
+gpus = 0
+allow_internet = false

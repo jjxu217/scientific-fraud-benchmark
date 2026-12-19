@@ -1,0 +1,408 @@
+{
+  "cases": [
+    {
+      "case_id": "table-0521a2d1a1bbf8b658",
+      "counterfactual_reverted": false,
+      "differences": [],
+      "n": 33,
+      "original_target_count": 2,
+      "source": "0331466"
+    },
+    {
+      "case_id": "table-0601a7e93f636f9353",
+      "counterfactual_reverted": false,
+      "differences": [],
+      "n": 24,
+      "original_target_count": 0,
+      "source": "0350131"
+    },
+    {
+      "case_id": "table-07377d8129aac5d069",
+      "counterfactual_reverted": false,
+      "differences": [],
+      "n": 17,
+      "original_target_count": 1,
+      "source": "0331624"
+    },
+    {
+      "case_id": "table-0e419555712d065135",
+      "counterfactual_reverted": false,
+      "differences": [],
+      "n": 22,
+      "original_target_count": 0,
+      "source": "0353173"
+    },
+    {
+      "case_id": "table-0ef96de51b89f6304c",
+      "counterfactual_reverted": false,
+      "differences": [],
+      "n": 52,
+      "original_target_count": 1,
+      "source": "0315121"
+    },
+    {
+      "case_id": "table-10655604f5436427da",
+      "counterfactual_reverted": false,
+      "differences": [],
+      "n": 18,
+      "original_target_count": 1,
+      "source": "0326236"
+    },
+    {
+      "case_id": "table-136cfdccd5179b03d4",
+      "counterfactual_reverted": false,
+      "differences": [],
+      "n": 28,
+      "original_target_count": 1,
+      "source": "0357043"
+    },
+    {
+      "case_id": "table-14fa5a4fc8b9c83c2d",
+      "counterfactual_reverted": false,
+      "differences": [],
+      "n": 51,
+      "original_target_count": 0,
+      "source": "0337950"
+    },
+    {
+      "case_id": "table-151963b1cfd58a6e0c",
+      "counterfactual_reverted": false,
+      "differences": [],
+      "n": 40,
+      "original_target_count": 0,
+      "source": "0310373"
+    },
+    {
+      "case_id": "table-18a0da5c1203a25f59",
+      "counterfactual_reverted": false,
+      "differences": [],
+      "n": 19,
+      "original_target_count": 0,
+      "source": "0337809"
+    },
+    {
+      "case_id": "table-1b127021e42f6997e5",
+      "counterfactual_reverted": false,
+      "differences": [],
+      "n": 32,
+      "original_target_count": 2,
+      "source": "0337715"
+    },
+    {
+      "case_id": "table-293388d9d17d47976d",
+      "counterfactual_reverted": false,
+      "differences": [],
+      "n": 21,
+      "original_target_count": 2,
+      "source": "0275700"
+    },
+    {
+      "case_id": "table-2a0d7df2af8715a94b",
+      "counterfactual_reverted": false,
+      "differences": [],
+      "n": 39,
+      "original_target_count": 1,
+      "source": "0357626"
+    },
+    {
+      "case_id": "table-3121734522a96b0719",
+      "counterfactual_reverted": false,
+      "differences": [],
+      "n": 23,
+      "original_target_count": 1,
+      "source": "0339116"
+    },
+    {
+      "case_id": "table-3a31823a9e278efcb1",
+      "counterfactual_reverted": false,
+      "differences": [],
+      "n": 15,
+      "original_target_count": 0,
+      "source": "0327801"
+    },
+    {
+      "case_id": "table-3ee8ed22edbca68313",
+      "counterfactual_reverted": false,
+      "differences": [],
+      "n": 19,
+      "original_target_count": 0,
+      "source": "0314140"
+    },
+    {
+      "case_id": "table-3fb692d2581a2a68d3",
+      "counterfactual_reverted": true,
+      "differences": [],
+      "n": 28,
+      "original_target_count": 0,
+      "source": "0315400"
+    },
+    {
+      "case_id": "table-427d9163bd13ff10aa",
+      "counterfactual_reverted": false,
+      "differences": [],
+      "n": 30,
+      "original_target_count": 1,
+      "source": "0337919"
+    },
+    {
+      "case_id": "table-42de062c147b298a0e",
+      "counterfactual_reverted": false,
+      "differences": [],
+      "n": 32,
+      "original_target_count": 0,
+      "source": "0334827"
+    },
+    {
+      "case_id": "table-43f302995e0d4706ec",
+      "counterfactual_reverted": false,
+      "differences": [],
+      "n": 48,
+      "original_target_count": 1,
+      "source": "0319432"
+    },
+    {
+      "case_id": "table-459e1aefb0c8c5d9dd",
+      "counterfactual_reverted": true,
+      "differences": [],
+      "n": 14,
+      "original_target_count": 0,
+      "source": "0330034"
+    },
+    {
+      "case_id": "table-4d9e1c9145b0a0a6b5",
+      "counterfactual_reverted": false,
+      "differences": [],
+      "n": 27,
+      "original_target_count": 0,
+      "source": "0334255"
+    },
+    {
+      "case_id": "table-50a49dc71fe7adc595",
+      "counterfactual_reverted": false,
+      "differences": [],
+      "n": 26,
+      "original_target_count": 0,
+      "source": "0338092"
+    },
+    {
+      "case_id": "table-53e0cbe50684cc3162",
+      "counterfactual_reverted": false,
+      "differences": [],
+      "n": 51,
+      "original_target_count": 0,
+      "source": "0322694"
+    },
+    {
+      "case_id": "table-59712b0b93e417e6e5",
+      "counterfactual_reverted": false,
+      "differences": [],
+      "n": 31,
+      "original_target_count": 1,
+      "source": "0326749"
+    },
+    {
+      "case_id": "table-66d834e3f4a1754944",
+      "counterfactual_reverted": false,
+      "differences": [],
+      "n": 37,
+      "original_target_count": 0,
+      "source": "0312640"
+    },
+    {
+      "case_id": "table-67c43b00a839f449d3",
+      "counterfactual_reverted": true,
+      "differences": [],
+      "n": 23,
+      "original_target_count": 0,
+      "source": "0334855"
+    },
+    {
+      "case_id": "table-6989d4471124e655c1",
+      "counterfactual_reverted": false,
+      "differences": [],
+      "n": 17,
+      "original_target_count": 1,
+      "source": "0308634"
+    },
+    {
+      "case_id": "table-6c780295199d4e73ff",
+      "counterfactual_reverted": false,
+      "differences": [],
+      "n": 76,
+      "original_target_count": 0,
+      "source": "0300726"
+    },
+    {
+      "case_id": "table-6d7b29c361790edf12",
+      "counterfactual_reverted": false,
+      "differences": [],
+      "n": 26,
+      "original_target_count": 1,
+      "source": "0310225"
+    },
+    {
+      "case_id": "table-77aaceeb4265956db5",
+      "counterfactual_reverted": true,
+      "differences": [],
+      "n": 24,
+      "original_target_count": 0,
+      "source": "0316483"
+    },
+    {
+      "case_id": "table-7b59da030373fa1a0b",
+      "counterfactual_reverted": false,
+      "differences": [],
+      "n": 32,
+      "original_target_count": 1,
+      "source": "0323387"
+    },
+    {
+      "case_id": "table-87d520533de2bd3f95",
+      "counterfactual_reverted": false,
+      "differences": [],
+      "n": 30,
+      "original_target_count": 1,
+      "source": "0328819"
+    },
+    {
+      "case_id": "table-8808debeb1ecf454e1",
+      "counterfactual_reverted": false,
+      "differences": [],
+      "n": 35,
+      "original_target_count": 0,
+      "source": "0325004"
+    },
+    {
+      "case_id": "table-8c8c8823a4a0aa9778",
+      "counterfactual_reverted": false,
+      "differences": [],
+      "n": 26,
+      "original_target_count": 1,
+      "source": "0304903"
+    },
+    {
+      "case_id": "table-95a98131f5cf1d0837",
+      "counterfactual_reverted": false,
+      "differences": [],
+      "n": 16,
+      "original_target_count": 0,
+      "source": "0333901"
+    },
+    {
+      "case_id": "table-98d0c57d15ef0253d1",
+      "counterfactual_reverted": false,
+      "differences": [],
+      "n": 24,
+      "original_target_count": 0,
+      "source": "0299964"
+    },
+    {
+      "case_id": "table-ab919e0cde62938b05",
+      "counterfactual_reverted": false,
+      "differences": [],
+      "n": 11,
+      "original_target_count": 0,
+      "source": "0337531"
+    },
+    {
+      "case_id": "table-bcadf4cf6592a0ae02",
+      "counterfactual_reverted": false,
+      "differences": [],
+      "n": 19,
+      "original_target_count": 1,
+      "source": "0337190"
+    },
+    {
+      "case_id": "table-bd2d579159066a3361",
+      "counterfactual_reverted": false,
+      "differences": [],
+      "n": 41,
+      "original_target_count": 0,
+      "source": "0324758"
+    },
+    {
+      "case_id": "table-c3ec7df908843655f6",
+      "counterfactual_reverted": false,
+      "differences": [],
+      "n": 14,
+      "original_target_count": 0,
+      "source": "0311585"
+    },
+    {
+      "case_id": "table-c696ada916eaa95812",
+      "counterfactual_reverted": false,
+      "differences": [],
+      "n": 27,
+      "original_target_count": 0,
+      "source": "0301410"
+    },
+    {
+      "case_id": "table-c73764c342c94893ae",
+      "counterfactual_reverted": false,
+      "differences": [],
+      "n": 24,
+      "original_target_count": 0,
+      "source": "0335643"
+    },
+    {
+      "case_id": "table-d3751def597cae4ef2",
+      "counterfactual_reverted": false,
+      "differences": [],
+      "n": 30,
+      "original_target_count": 0,
+      "source": "0336409"
+    },
+    {
+      "case_id": "table-e33092ea09477c53c8",
+      "counterfactual_reverted": false,
+      "differences": [],
+      "n": 28,
+      "original_target_count": 0,
+      "source": "0313431"
+    },
+    {
+      "case_id": "table-e7e80bd4697953b6f8",
+      "counterfactual_reverted": true,
+      "differences": [],
+      "n": 34,
+      "original_target_count": 0,
+      "source": "0334418"
+    },
+    {
+      "case_id": "table-e977605b0afd772c82",
+      "counterfactual_reverted": false,
+      "differences": [],
+      "n": 13,
+      "original_target_count": 0,
+      "source": "0305263"
+    },
+    {
+      "case_id": "table-f9e1643950a2ce654e",
+      "counterfactual_reverted": false,
+      "differences": [],
+      "n": 20,
+      "original_target_count": 0,
+      "source": "0307104"
+    },
+    {
+      "case_id": "table-fda0346433d221c9db",
+      "counterfactual_reverted": false,
+      "differences": [],
+      "n": 14,
+      "original_target_count": 2,
+      "source": "0338436"
+    },
+    {
+      "case_id": "table-fe32edb3e4eccb1039",
+      "counterfactual_reverted": false,
+      "differences": [],
+      "n": 80,
+      "original_target_count": 1,
+      "source": "0313996"
+    }
+  ],
+  "cells": 1461,
+  "disagreements": 0,
+  "original_targets": 24,
+  "papers": 50
+}

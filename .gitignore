@@ -24,3 +24,7 @@ outputs/
 .DS_Store
 .idea/
 .vscode/
+
+# Reconstructed offline from the pinned public extracts
+data/audit50/sources/
+harbor/tasks/table-*/

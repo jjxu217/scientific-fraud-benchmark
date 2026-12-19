@@ -1,0 +1,27 @@
+{
+  "blocklist_discovery_complete": false,
+  "diagnostics": "Descriptive on public dev, not a model evaluation.",
+  "display_alerts": 24,
+  "docker_tested": false,
+  "edited_tasks": 5,
+  "exact_year_pairs": 24,
+  "external_model_families": 0,
+  "feature_auc": {
+    "locations": 0.5288,
+    "paper.txt": 0.5344,
+    "scope.json": 0.532,
+    "table.json": 0.4992,
+    "year": 0.5184
+  },
+  "forensic_tasks": 50,
+  "formal_release": false,
+  "independent_adjudication": false,
+  "modalities": {
+    "interval": 34,
+    "percentage": 16
+  },
+  "open_track": false,
+  "private_split": false,
+  "screening_tasks": 50,
+  "version": "plos-table-dev-v1"
+}

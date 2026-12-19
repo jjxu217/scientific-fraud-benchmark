@@ -1,0 +1,252 @@
+{
+  "0275700": {
+    "retrieved_at": "2026-12-19T20:01:54.230001+00:00",
+    "sha256": "22971c8a429f1dacc3f88128536f85f8e7d7d2fa4bdee3335280c1d0d0ea2d6c",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11824971.1/PMC11824971.1.xml"
+  },
+  "0299964": {
+    "retrieved_at": "2026-12-19T20:02:03.837706+00:00",
+    "sha256": "9ee6a48ebb00874a9f9a631d99c0ade051db84a564bf1fb45c5e3c5e392a37c3",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11469612.1/PMC11469612.1.xml"
+  },
+  "0300726": {
+    "retrieved_at": "2026-12-19T20:02:00.145838+00:00",
+    "sha256": "145240f13710e10784a2ccb3ac69c8a51259729d9ebda1ce1a753770f05ca4e9",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11486375.1/PMC11486375.1.xml"
+  },
+  "0301410": {
+    "retrieved_at": "2026-12-19T20:02:03.914057+00:00",
+    "sha256": "b110b8e0c198ef6f0c61f8dd3977607a68402275a7bec6ac1451bde8c91f92c6",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11003691.1/PMC11003691.1.xml"
+  },
+  "0304903": {
+    "retrieved_at": "2026-12-19T20:02:02.061841+00:00",
+    "sha256": "fe7546f1855bdf487b7265d939f629e91dd077054722f6c40c84bc74a08f87f9",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11164399.1/PMC11164399.1.xml"
+  },
+  "0305263": {
+    "retrieved_at": "2026-12-19T20:02:05.805290+00:00",
+    "sha256": "01d6824ec32122a3665d950e88c374425953733be59b692da391ed68c8a7b4fe",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11210875.1/PMC11210875.1.xml"
+  },
+  "0307104": {
+    "retrieved_at": "2026-12-19T20:02:05.812296+00:00",
+    "sha256": "eaf33f0c60ff2c0616b0ca0d02eacc2f8356313f15b0b73b115fb1411ec7ca85",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11265656.1/PMC11265656.1.xml"
+  },
+  "0308634": {
+    "retrieved_at": "2026-12-19T20:02:00.185924+00:00",
+    "sha256": "447ee87eab8e334a3f6c46ba1b59b735fca925d8b98b5b7f2bfe46a60cc2dde5",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11309376.1/PMC11309376.1.xml"
+  },
+  "0310225": {
+    "retrieved_at": "2026-12-19T20:02:00.156920+00:00",
+    "sha256": "7b23c3dba6a972b83981368707e708262a001beb0e5bc90dca43de18273a02a6",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11521244.1/PMC11521244.1.xml"
+  },
+  "0310373": {
+    "retrieved_at": "2026-12-19T20:01:54.087987+00:00",
+    "sha256": "d0952da62a84116a2a0d34cf9357c9f5f3b841f7b824dfda94394c85b41bf9d3",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11398689.1/PMC11398689.1.xml"
+  },
+  "0311585": {
+    "retrieved_at": "2026-12-19T20:02:03.862344+00:00",
+    "sha256": "c49ebe93240af89e95d4319d47947457a5f10e5e795ebfdc1a916d8cff54c709",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12132976.1/PMC12132976.1.xml"
+  },
+  "0312640": {
+    "retrieved_at": "2026-12-19T20:02:00.154992+00:00",
+    "sha256": "492ebf682401ff762556e71a8e8243fc52a0ef5ec1bc5f902c5fa3c075845dcb",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12704884.1/PMC12704884.1.xml"
+  },
+  "0313431": {
+    "retrieved_at": "2026-12-19T20:02:05.893739+00:00",
+    "sha256": "22324dcff43b94b7bc212f98af0c7185cd2869c21d21091db45dda919fea0f32",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11709301.1/PMC11709301.1.xml"
+  },
+  "0313996": {
+    "retrieved_at": "2026-12-19T20:02:07.634035+00:00",
+    "sha256": "1ce038f50724f9201f177dcdfa6c06c2f5af7d17d89561cbc8993889cb69bfbe",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11588281.1/PMC11588281.1.xml"
+  },
+  "0314140": {
+    "retrieved_at": "2026-12-19T20:01:56.079722+00:00",
+    "sha256": "e37c47b17e8de4f3c9c57680c3fce9469684439a09ab4876f792cdf215c498a1",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11581355.1/PMC11581355.1.xml"
+  },
+  "0315121": {
+    "retrieved_at": "2026-12-19T20:01:51.441889+00:00",
+    "sha256": "840435dd44b928c43aab74ef9194c0667e5cb37dc53dc854b2a21c2d6768b4b1",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11676783.1/PMC11676783.1.xml"
+  },
+  "0315400": {
+    "retrieved_at": "2026-12-19T20:01:56.094044+00:00",
+    "sha256": "75aa00a51dc169fe70b5e9f30ebfa6dd08bba3067d1e7fa9dee0c666fae30895",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11651602.1/PMC11651602.1.xml"
+  },
+  "0316483": {
+    "retrieved_at": "2026-12-19T20:02:02.100332+00:00",
+    "sha256": "a3bf4fc6127e58388ce721e3176641800f8a0554dbcc799fb3009b5a5c466e1a",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11867340.1/PMC11867340.1.xml"
+  },
+  "0319432": {
+    "retrieved_at": "2026-12-19T20:01:58.293956+00:00",
+    "sha256": "5c8da9f1c7e14121783872da3b2d551d740da5c336a65cd40b730e794ecfbd9e",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11952231.1/PMC11952231.1.xml"
+  },
+  "0322694": {
+    "retrieved_at": "2026-12-19T20:01:58.119894+00:00",
+    "sha256": "143fa67324c3a8862eb5339bdb3afb32e8bbb74e2b84ec7b08eec964a00c3952",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12040134.1/PMC12040134.1.xml"
+  },
+  "0323387": {
+    "retrieved_at": "2026-12-19T20:02:02.153832+00:00",
+    "sha256": "8305d91fcd87e698b33da4657347531512952bb5edf399ed8fad38e50fbd6f9f",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12064027.1/PMC12064027.1.xml"
+  },
+  "0324758": {
+    "retrieved_at": "2026-12-19T20:02:03.874583+00:00",
+    "sha256": "f61d56e6eff19c6b3b865357f1fc997a1c9ae963be939c1d8025424ff4e1edf9",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12094735.1/PMC12094735.1.xml"
+  },
+  "0325004": {
+    "retrieved_at": "2026-12-19T20:02:02.047390+00:00",
+    "sha256": "4cb7bff24cb041d992e0f98d14e9fdec4cbc671de33a625d96385b8e1fb764d9",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12151354.1/PMC12151354.1.xml"
+  },
+  "0326236": {
+    "retrieved_at": "2026-12-19T20:01:51.501716+00:00",
+    "sha256": "a7fcd30e21d08a925d6014176492d93ad44d69bf813a6741fc36099184a7261b",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12316221.1/PMC12316221.1.xml"
+  },
+  "0326749": {
+    "retrieved_at": "2026-12-19T20:02:00.185679+00:00",
+    "sha256": "1a1c74747e1b32f2076f711ca11120e743e92a285d9c406ae98bbd45a765d7c5",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12225821.1/PMC12225821.1.xml"
+  },
+  "0327801": {
+    "retrieved_at": "2026-12-19T20:01:56.129460+00:00",
+    "sha256": "48085f50a7ed66a8c94fa4e99d370301581c06f6b42a0dc6c787622c4537a6b1",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12270163.1/PMC12270163.1.xml"
+  },
+  "0328819": {
+    "retrieved_at": "2026-12-19T20:02:02.035059+00:00",
+    "sha256": "7b8d24e00d8af099e76b7addb2b9ddf85134d2eff40f924830d470ff9738adb3",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12286399.1/PMC12286399.1.xml"
+  },
+  "0330034": {
+    "retrieved_at": "2026-12-19T20:01:58.206148+00:00",
+    "sha256": "46d9548678137a3a98445b34a417d1a01a703b0f135aad29f19e24fb614cda45",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12422484.1/PMC12422484.1.xml"
+  },
+  "0331466": {
+    "retrieved_at": "2026-12-19T20:01:51.487037+00:00",
+    "sha256": "d3d43dd0e054aa8cc3f56436243939e3a200d854d09dca271d75f212dcb107e4",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12459849.1/PMC12459849.1.xml"
+  },
+  "0331624": {
+    "retrieved_at": "2026-12-19T20:01:51.281781+00:00",
+    "sha256": "b92ef2498de2e04d5153f7820780276a4e746b669da84e5f1455dbc46eec4dd5",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12500156.1/PMC12500156.1.xml"
+  },
+  "0333901": {
+    "retrieved_at": "2026-12-19T20:02:02.059162+00:00",
+    "sha256": "6b820275c3a788db66ac95ff6064fd49e987f4282a52f103f277bbe828174a56",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12517482.1/PMC12517482.1.xml"
+  },
+  "0334255": {
+    "retrieved_at": "2026-12-19T20:01:58.209582+00:00",
+    "sha256": "e352978a622e55278d74d49d5050969c0e1f293e7740eef533bfb0c623f7f2c8",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12571272.1/PMC12571272.1.xml"
+  },
+  "0334418": {
+    "retrieved_at": "2026-12-19T20:02:05.890236+00:00",
+    "sha256": "c35240327ed991e06cde7d1352f6f86c1df387955c730605f5796ca45717fd5d",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12533879.1/PMC12533879.1.xml"
+  },
+  "0334827": {
+    "retrieved_at": "2026-12-19T20:01:58.089339+00:00",
+    "sha256": "0742ae8a4cdc29552535b9e084fb046e5bf7d5fbe0108312440fd08008b7d02a",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12533918.1/PMC12533918.1.xml"
+  },
+  "0334855": {
+    "retrieved_at": "2026-12-19T20:02:00.165303+00:00",
+    "sha256": "884b906b67e9a56c3961be511b3c51783b120976f51c765b4bed6e38d6ac8ee6",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12533878.1/PMC12533878.1.xml"
+  },
+  "0335643": {
+    "retrieved_at": "2026-12-19T20:02:05.812189+00:00",
+    "sha256": "27347216b3f7e451311833affe17bb24fdf42ca560c6d00471f747383117943b",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12585096.1/PMC12585096.1.xml"
+  },
+  "0336409": {
+    "retrieved_at": "2026-12-19T20:02:05.801900+00:00",
+    "sha256": "8976b7b6f17c07288ecc0a990a7215b1c19d74396f17f7a70a32e1114e3c7c21",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12614529.1/PMC12614529.1.xml"
+  },
+  "0337190": {
+    "retrieved_at": "2026-12-19T20:02:03.914197+00:00",
+    "sha256": "49a4e5399948381929df197c767e45a6b2d3fa999ce165dc469a0ba18c33b18e",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12677571.1/PMC12677571.1.xml"
+  },
+  "0337531": {
+    "retrieved_at": "2026-12-19T20:02:03.921785+00:00",
+    "sha256": "3001a34be342a12cf4a4560248d8f59f697c27e3953412ce306a6efad98ac007",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12680252.1/PMC12680252.1.xml"
+  },
+  "0337715": {
+    "retrieved_at": "2026-12-19T20:01:54.161815+00:00",
+    "sha256": "0e33831bee2c55ec890442a3c926720c6c6b57e0d84302b2986f50039ff0988e",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12685211.1/PMC12685211.1.xml"
+  },
+  "0337809": {
+    "retrieved_at": "2026-12-19T20:01:54.151169+00:00",
+    "sha256": "4df9376628d017b27f90554f615235ebd6e56731ef0b4f7edf154906e74f0b04",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12668504.1/PMC12668504.1.xml"
+  },
+  "0337919": {
+    "retrieved_at": "2026-12-19T20:01:56.197918+00:00",
+    "sha256": "3017778ec25d901361453152f355bf85c82d1ee8e93f7420ca3f7d2b50861962",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12700372.1/PMC12700372.1.xml"
+  },
+  "0337950": {
+    "retrieved_at": "2026-12-19T20:01:54.174393+00:00",
+    "sha256": "021993074da6e1c05d9a4a3231b65d8f1ac1dd05440275944dd18063b0f6d668",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12680174.1/PMC12680174.1.xml"
+  },
+  "0338092": {
+    "retrieved_at": "2026-12-19T20:01:58.220543+00:00",
+    "sha256": "d5cd3c9ffe57e7e718b287c53b1ecf918a80adf9c7169051eac0bb38887fc63d",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12685158.1/PMC12685158.1.xml"
+  },
+  "0338436": {
+    "retrieved_at": "2026-12-19T20:02:07.662058+00:00",
+    "sha256": "32bafcc9d1ef507a1bdfd04c461d7404a56a8ca009af8487cbcab1482769aa3c",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12680356.1/PMC12680356.1.xml"
+  },
+  "0339116": {
+    "retrieved_at": "2026-12-19T20:01:56.169768+00:00",
+    "sha256": "c911073daa25ef57b1503dce5f5cdf26cfd4088a62d2540bb0afd9c40af85bb7",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12742772.1/PMC12742772.1.xml"
+  },
+  "0350131": {
+    "retrieved_at": "2026-12-19T20:01:51.220375+00:00",
+    "sha256": "be55ebf8225a06c03f53c313429075101c59dd761e5f42f4d10880ab2f5c4e4b",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13218492.1/PMC13218492.1.xml"
+  },
+  "0353173": {
+    "retrieved_at": "2026-12-19T20:01:51.523733+00:00",
+    "sha256": "84eff707a70fa692e7eb2ed5d84ef83bf809121f01f421ec45f519add6a07e92",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13375008.1/PMC13375008.1.xml"
+  },
+  "0357043": {
+    "retrieved_at": "2026-12-19T20:01:54.172858+00:00",
+    "sha256": "0af0ba8c6e507601b78ca292ff1c7820437b96645a6bac846d32e5c7a550ecab",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13524286.1/PMC13524286.1.xml"
+  },
+  "0357626": {
+    "retrieved_at": "2026-12-19T20:01:56.111514+00:00",
+    "sha256": "22bc33e0aea18c9e5ab185e15aad0c98b276a9f0495c604cf0bef447bbbf77e2",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13682656.1/PMC13682656.1.xml"
+  }
+}

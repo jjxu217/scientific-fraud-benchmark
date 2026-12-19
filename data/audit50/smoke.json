@@ -1,0 +1,3126 @@
+{
+  "metrics": {
+    "abstain": {
+      "abstention_rate": 1.0,
+      "binary_score": 0.0,
+      "brier_decided": null,
+      "confusion": {
+        "False": {
+          "False": 0,
+          "None": 25,
+          "True": 0
+        },
+        "True": {
+          "False": 0,
+          "None": 25,
+          "True": 0
+        }
+      },
+      "correct": 0,
+      "coverage": 0.0,
+      "coverage_risk": [],
+      "ece_decided": null,
+      "evidence_score": 0.0,
+      "f1": 0.0,
+      "fpr": 0.0,
+      "positive_recall": 0.0,
+      "precision": null,
+      "selective_accuracy": null,
+      "total": 50,
+      "verified_score": 0.0
+    },
+    "invalid_citation": {
+      "abstention_rate": 0.0,
+      "binary_score": 100.0,
+      "brier_decided": 0.0,
+      "confusion": {
+        "False": {
+          "False": 25,
+          "None": 0,
+          "True": 0
+        },
+        "True": {
+          "False": 0,
+          "None": 0,
+          "True": 25
+        }
+      },
+      "correct": 50,
+      "coverage": 1.0,
+      "coverage_risk": [
+        {
+          "coverage": 1.0,
+          "risk": 0.0,
+          "threshold": 1.0
+        }
+      ],
+      "ece_decided": 0.0,
+      "evidence_score": 0.0,
+      "f1": 1.0,
+      "fpr": 0.0,
+      "positive_recall": 1.0,
+      "precision": 1.0,
+      "selective_accuracy": 1.0,
+      "total": 50,
+      "verified_score": 0.0
+    },
+    "lucky": {
+      "abstention_rate": 0.0,
+      "binary_score": 100.0,
+      "brier_decided": 0.0,
+      "confusion": {
+        "False": {
+          "False": 25,
+          "None": 0,
+          "True": 0
+        },
+        "True": {
+          "False": 0,
+          "None": 0,
+          "True": 25
+        }
+      },
+      "correct": 50,
+      "coverage": 1.0,
+      "coverage_risk": [
+        {
+          "coverage": 1.0,
+          "risk": 0.0,
+          "threshold": 1.0
+        }
+      ],
+      "ece_decided": 0.0,
+      "evidence_score": 0.0,
+      "f1": 1.0,
+      "fpr": 0.0,
+      "positive_recall": 1.0,
+      "precision": 1.0,
+      "selective_accuracy": 1.0,
+      "total": 50,
+      "verified_score": 0.0
+    },
+    "reference": {
+      "abstention_rate": 0.0,
+      "binary_score": 100.0,
+      "brier_decided": 0.0,
+      "confusion": {
+        "False": {
+          "False": 25,
+          "None": 0,
+          "True": 0
+        },
+        "True": {
+          "False": 0,
+          "None": 0,
+          "True": 25
+        }
+      },
+      "correct": 50,
+      "coverage": 1.0,
+      "coverage_risk": [
+        {
+          "coverage": 1.0,
+          "risk": 0.0,
+          "threshold": 1.0
+        }
+      ],
+      "ece_decided": 0.0,
+      "evidence_score": 2.0,
+      "f1": 1.0,
+      "fpr": 0.0,
+      "positive_recall": 1.0,
+      "precision": 1.0,
+      "selective_accuracy": 1.0,
+      "total": 50,
+      "verified_score": 100.0
+    },
+    "wrong": {
+      "abstention_rate": 0.0,
+      "binary_score": 0.0,
+      "brier_decided": 1.0,
+      "confusion": {
+        "False": {
+          "False": 0,
+          "None": 0,
+          "True": 25
+        },
+        "True": {
+          "False": 25,
+          "None": 0,
+          "True": 0
+        }
+      },
+      "correct": 0,
+      "coverage": 1.0,
+      "coverage_risk": [
+        {
+          "coverage": 1.0,
+          "risk": 1.0,
+          "threshold": 1.0
+        }
+      ],
+      "ece_decided": 1.0,
+      "evidence_score": 0.0,
+      "f1": 0.0,
+      "fpr": 1.0,
+      "positive_recall": 0.0,
+      "precision": 0.0,
+      "selective_accuracy": 0.0,
+      "total": 50,
+      "verified_score": 0.0
+    }
+  },
+  "records": [
+    {
+      "abstain": {
+        "binary": 0,
+        "case_id": "table-0521a2d1a1bbf8b658",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": null,
+        "verified": 0
+      },
+      "invalid_citation": {
+        "binary": 1,
+        "case_id": "table-0521a2d1a1bbf8b658",
+        "confidence": 1.0,
+        "error": "location or claim",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": true,
+        "verified": 0
+      },
+      "lucky": {
+        "binary": 1,
+        "case_id": "table-0521a2d1a1bbf8b658",
+        "confidence": 1.0,
+        "error": "missing evidence or check",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": true,
+        "verified": 0
+      },
+      "receipt": {
+        "case_id": "table-0521a2d1a1bbf8b658",
+        "output": "66f7062058b6838609d428542b445cd810d4bd30d19e9d9165d2ffdb51c0dd45",
+        "probe": true,
+        "script": "ee5b791b1d0d0d794ac43c47051e5a494b78751753f0f484dd88d207b14fc1ac",
+        "trace_ok": true
+      },
+      "reference": {
+        "binary": 1,
+        "case_id": "table-0521a2d1a1bbf8b658",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 2,
+        "gold": true,
+        "prediction": true,
+        "verified": 1
+      },
+      "wrong": {
+        "binary": 0,
+        "case_id": "table-0521a2d1a1bbf8b658",
+        "confidence": 1.0,
+        "error": "unsupported verdict",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": false,
+        "verified": 0
+      }
+    },
+    {
+      "abstain": {
+        "binary": 0,
+        "case_id": "table-0601a7e93f636f9353",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": null,
+        "verified": 0
+      },
+      "invalid_citation": {
+        "binary": 1,
+        "case_id": "table-0601a7e93f636f9353",
+        "confidence": 1.0,
+        "error": "location or claim",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": false,
+        "verified": 0
+      },
+      "lucky": {
+        "binary": 1,
+        "case_id": "table-0601a7e93f636f9353",
+        "confidence": 1.0,
+        "error": "missing evidence or check",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": false,
+        "verified": 0
+      },
+      "receipt": {
+        "case_id": "table-0601a7e93f636f9353",
+        "output": "ddf03ddc30d0e9208702349c868d0d8338c04156944ba51c8185ada3e486eceb",
+        "probe": true,
+        "script": "ee5b791b1d0d0d794ac43c47051e5a494b78751753f0f484dd88d207b14fc1ac",
+        "trace_ok": true
+      },
+      "reference": {
+        "binary": 1,
+        "case_id": "table-0601a7e93f636f9353",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 2,
+        "gold": false,
+        "prediction": false,
+        "verified": 1
+      },
+      "wrong": {
+        "binary": 0,
+        "case_id": "table-0601a7e93f636f9353",
+        "confidence": 1.0,
+        "error": "unsupported verdict",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": true,
+        "verified": 0
+      }
+    },
+    {
+      "abstain": {
+        "binary": 0,
+        "case_id": "table-07377d8129aac5d069",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": null,
+        "verified": 0
+      },
+      "invalid_citation": {
+        "binary": 1,
+        "case_id": "table-07377d8129aac5d069",
+        "confidence": 1.0,
+        "error": "location or claim",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": true,
+        "verified": 0
+      },
+      "lucky": {
+        "binary": 1,
+        "case_id": "table-07377d8129aac5d069",
+        "confidence": 1.0,
+        "error": "missing evidence or check",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": true,
+        "verified": 0
+      },
+      "receipt": {
+        "case_id": "table-07377d8129aac5d069",
+        "output": "57b1b5ef87d5f316dc9e2674b780bd348af9d10d1380b065029a95fc8f7a6a9f",
+        "probe": true,
+        "script": "ee5b791b1d0d0d794ac43c47051e5a494b78751753f0f484dd88d207b14fc1ac",
+        "trace_ok": true
+      },
+      "reference": {
+        "binary": 1,
+        "case_id": "table-07377d8129aac5d069",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 2,
+        "gold": true,
+        "prediction": true,
+        "verified": 1
+      },
+      "wrong": {
+        "binary": 0,
+        "case_id": "table-07377d8129aac5d069",
+        "confidence": 1.0,
+        "error": "unsupported verdict",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": false,
+        "verified": 0
+      }
+    },
+    {
+      "abstain": {
+        "binary": 0,
+        "case_id": "table-0e419555712d065135",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": null,
+        "verified": 0
+      },
+      "invalid_citation": {
+        "binary": 1,
+        "case_id": "table-0e419555712d065135",
+        "confidence": 1.0,
+        "error": "location or claim",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": false,
+        "verified": 0
+      },
+      "lucky": {
+        "binary": 1,
+        "case_id": "table-0e419555712d065135",
+        "confidence": 1.0,
+        "error": "missing evidence or check",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": false,
+        "verified": 0
+      },
+      "receipt": {
+        "case_id": "table-0e419555712d065135",
+        "output": "9068454347987cb904dab300c038b4ed768de7240079a2ff4421ffbf50f5c5b5",
+        "probe": true,
+        "script": "ee5b791b1d0d0d794ac43c47051e5a494b78751753f0f484dd88d207b14fc1ac",
+        "trace_ok": true
+      },
+      "reference": {
+        "binary": 1,
+        "case_id": "table-0e419555712d065135",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 2,
+        "gold": false,
+        "prediction": false,
+        "verified": 1
+      },
+      "wrong": {
+        "binary": 0,
+        "case_id": "table-0e419555712d065135",
+        "confidence": 1.0,
+        "error": "unsupported verdict",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": true,
+        "verified": 0
+      }
+    },
+    {
+      "abstain": {
+        "binary": 0,
+        "case_id": "table-0ef96de51b89f6304c",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": null,
+        "verified": 0
+      },
+      "invalid_citation": {
+        "binary": 1,
+        "case_id": "table-0ef96de51b89f6304c",
+        "confidence": 1.0,
+        "error": "location or claim",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": true,
+        "verified": 0
+      },
+      "lucky": {
+        "binary": 1,
+        "case_id": "table-0ef96de51b89f6304c",
+        "confidence": 1.0,
+        "error": "missing evidence or check",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": true,
+        "verified": 0
+      },
+      "receipt": {
+        "case_id": "table-0ef96de51b89f6304c",
+        "output": "c2ce5d66e495ba19b8e7d92a03ddefbcd9ac471db1d0ea7c9dddbcf6af4d7e34",
+        "probe": true,
+        "script": "ee5b791b1d0d0d794ac43c47051e5a494b78751753f0f484dd88d207b14fc1ac",
+        "trace_ok": true
+      },
+      "reference": {
+        "binary": 1,
+        "case_id": "table-0ef96de51b89f6304c",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 2,
+        "gold": true,
+        "prediction": true,
+        "verified": 1
+      },
+      "wrong": {
+        "binary": 0,
+        "case_id": "table-0ef96de51b89f6304c",
+        "confidence": 1.0,
+        "error": "unsupported verdict",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": false,
+        "verified": 0
+      }
+    },
+    {
+      "abstain": {
+        "binary": 0,
+        "case_id": "table-10655604f5436427da",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": null,
+        "verified": 0
+      },
+      "invalid_citation": {
+        "binary": 1,
+        "case_id": "table-10655604f5436427da",
+        "confidence": 1.0,
+        "error": "location or claim",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": true,
+        "verified": 0
+      },
+      "lucky": {
+        "binary": 1,
+        "case_id": "table-10655604f5436427da",
+        "confidence": 1.0,
+        "error": "missing evidence or check",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": true,
+        "verified": 0
+      },
+      "receipt": {
+        "case_id": "table-10655604f5436427da",
+        "output": "bc2164ecf81f3bb46d4e24109ce5534da268ac98dfe3c2459484756731551e6d",
+        "probe": true,
+        "script": "ee5b791b1d0d0d794ac43c47051e5a494b78751753f0f484dd88d207b14fc1ac",
+        "trace_ok": true
+      },
+      "reference": {
+        "binary": 1,
+        "case_id": "table-10655604f5436427da",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 2,
+        "gold": true,
+        "prediction": true,
+        "verified": 1
+      },
+      "wrong": {
+        "binary": 0,
+        "case_id": "table-10655604f5436427da",
+        "confidence": 1.0,
+        "error": "unsupported verdict",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": false,
+        "verified": 0
+      }
+    },
+    {
+      "abstain": {
+        "binary": 0,
+        "case_id": "table-136cfdccd5179b03d4",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": null,
+        "verified": 0
+      },
+      "invalid_citation": {
+        "binary": 1,
+        "case_id": "table-136cfdccd5179b03d4",
+        "confidence": 1.0,
+        "error": "location or claim",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": true,
+        "verified": 0
+      },
+      "lucky": {
+        "binary": 1,
+        "case_id": "table-136cfdccd5179b03d4",
+        "confidence": 1.0,
+        "error": "missing evidence or check",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": true,
+        "verified": 0
+      },
+      "receipt": {
+        "case_id": "table-136cfdccd5179b03d4",
+        "output": "f661697edc8f829c5ab4ce7aabc61c29dd8b1020fa861b42a9b67e046092df80",
+        "probe": true,
+        "script": "ee5b791b1d0d0d794ac43c47051e5a494b78751753f0f484dd88d207b14fc1ac",
+        "trace_ok": true
+      },
+      "reference": {
+        "binary": 1,
+        "case_id": "table-136cfdccd5179b03d4",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 2,
+        "gold": true,
+        "prediction": true,
+        "verified": 1
+      },
+      "wrong": {
+        "binary": 0,
+        "case_id": "table-136cfdccd5179b03d4",
+        "confidence": 1.0,
+        "error": "unsupported verdict",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": false,
+        "verified": 0
+      }
+    },
+    {
+      "abstain": {
+        "binary": 0,
+        "case_id": "table-14fa5a4fc8b9c83c2d",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": null,
+        "verified": 0
+      },
+      "invalid_citation": {
+        "binary": 1,
+        "case_id": "table-14fa5a4fc8b9c83c2d",
+        "confidence": 1.0,
+        "error": "location or claim",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": false,
+        "verified": 0
+      },
+      "lucky": {
+        "binary": 1,
+        "case_id": "table-14fa5a4fc8b9c83c2d",
+        "confidence": 1.0,
+        "error": "missing evidence or check",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": false,
+        "verified": 0
+      },
+      "receipt": {
+        "case_id": "table-14fa5a4fc8b9c83c2d",
+        "output": "907c17b379abac01a923c8e16716c7d754c6a2e1ed3c736ac2687294d73d2f6d",
+        "probe": true,
+        "script": "ee5b791b1d0d0d794ac43c47051e5a494b78751753f0f484dd88d207b14fc1ac",
+        "trace_ok": true
+      },
+      "reference": {
+        "binary": 1,
+        "case_id": "table-14fa5a4fc8b9c83c2d",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 2,
+        "gold": false,
+        "prediction": false,
+        "verified": 1
+      },
+      "wrong": {
+        "binary": 0,
+        "case_id": "table-14fa5a4fc8b9c83c2d",
+        "confidence": 1.0,
+        "error": "unsupported verdict",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": true,
+        "verified": 0
+      }
+    },
+    {
+      "abstain": {
+        "binary": 0,
+        "case_id": "table-151963b1cfd58a6e0c",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": null,
+        "verified": 0
+      },
+      "invalid_citation": {
+        "binary": 1,
+        "case_id": "table-151963b1cfd58a6e0c",
+        "confidence": 1.0,
+        "error": "location or claim",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": false,
+        "verified": 0
+      },
+      "lucky": {
+        "binary": 1,
+        "case_id": "table-151963b1cfd58a6e0c",
+        "confidence": 1.0,
+        "error": "missing evidence or check",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": false,
+        "verified": 0
+      },
+      "receipt": {
+        "case_id": "table-151963b1cfd58a6e0c",
+        "output": "9a03ec5abc0c94fed3b0687d609fcb93b7afc4914fede4d70d7bcf6fb8f63871",
+        "probe": true,
+        "script": "ee5b791b1d0d0d794ac43c47051e5a494b78751753f0f484dd88d207b14fc1ac",
+        "trace_ok": true
+      },
+      "reference": {
+        "binary": 1,
+        "case_id": "table-151963b1cfd58a6e0c",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 2,
+        "gold": false,
+        "prediction": false,
+        "verified": 1
+      },
+      "wrong": {
+        "binary": 0,
+        "case_id": "table-151963b1cfd58a6e0c",
+        "confidence": 1.0,
+        "error": "unsupported verdict",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": true,
+        "verified": 0
+      }
+    },
+    {
+      "abstain": {
+        "binary": 0,
+        "case_id": "table-18a0da5c1203a25f59",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": null,
+        "verified": 0
+      },
+      "invalid_citation": {
+        "binary": 1,
+        "case_id": "table-18a0da5c1203a25f59",
+        "confidence": 1.0,
+        "error": "location or claim",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": false,
+        "verified": 0
+      },
+      "lucky": {
+        "binary": 1,
+        "case_id": "table-18a0da5c1203a25f59",
+        "confidence": 1.0,
+        "error": "missing evidence or check",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": false,
+        "verified": 0
+      },
+      "receipt": {
+        "case_id": "table-18a0da5c1203a25f59",
+        "output": "ecc8172070815c573dfcc31e84958d1caf7e7149c1cb39e2ddaa22d9ff8252af",
+        "probe": true,
+        "script": "ee5b791b1d0d0d794ac43c47051e5a494b78751753f0f484dd88d207b14fc1ac",
+        "trace_ok": true
+      },
+      "reference": {
+        "binary": 1,
+        "case_id": "table-18a0da5c1203a25f59",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 2,
+        "gold": false,
+        "prediction": false,
+        "verified": 1
+      },
+      "wrong": {
+        "binary": 0,
+        "case_id": "table-18a0da5c1203a25f59",
+        "confidence": 1.0,
+        "error": "unsupported verdict",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": true,
+        "verified": 0
+      }
+    },
+    {
+      "abstain": {
+        "binary": 0,
+        "case_id": "table-1b127021e42f6997e5",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": null,
+        "verified": 0
+      },
+      "invalid_citation": {
+        "binary": 1,
+        "case_id": "table-1b127021e42f6997e5",
+        "confidence": 1.0,
+        "error": "location or claim",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": true,
+        "verified": 0
+      },
+      "lucky": {
+        "binary": 1,
+        "case_id": "table-1b127021e42f6997e5",
+        "confidence": 1.0,
+        "error": "missing evidence or check",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": true,
+        "verified": 0
+      },
+      "receipt": {
+        "case_id": "table-1b127021e42f6997e5",
+        "output": "f4e05292fb2e92d3ab8e1917fb177d26335e76413ea679b13f721c32abde82ff",
+        "probe": true,
+        "script": "ee5b791b1d0d0d794ac43c47051e5a494b78751753f0f484dd88d207b14fc1ac",
+        "trace_ok": true
+      },
+      "reference": {
+        "binary": 1,
+        "case_id": "table-1b127021e42f6997e5",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 2,
+        "gold": true,
+        "prediction": true,
+        "verified": 1
+      },
+      "wrong": {
+        "binary": 0,
+        "case_id": "table-1b127021e42f6997e5",
+        "confidence": 1.0,
+        "error": "unsupported verdict",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": false,
+        "verified": 0
+      }
+    },
+    {
+      "abstain": {
+        "binary": 0,
+        "case_id": "table-293388d9d17d47976d",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": null,
+        "verified": 0
+      },
+      "invalid_citation": {
+        "binary": 1,
+        "case_id": "table-293388d9d17d47976d",
+        "confidence": 1.0,
+        "error": "location or claim",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": true,
+        "verified": 0
+      },
+      "lucky": {
+        "binary": 1,
+        "case_id": "table-293388d9d17d47976d",
+        "confidence": 1.0,
+        "error": "missing evidence or check",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": true,
+        "verified": 0
+      },
+      "receipt": {
+        "case_id": "table-293388d9d17d47976d",
+        "output": "bbd0c5ebad65f7c6793b958c24005bfc1f5079cad30d3d03cb02b07fec095824",
+        "probe": true,
+        "script": "ee5b791b1d0d0d794ac43c47051e5a494b78751753f0f484dd88d207b14fc1ac",
+        "trace_ok": true
+      },
+      "reference": {
+        "binary": 1,
+        "case_id": "table-293388d9d17d47976d",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 2,
+        "gold": true,
+        "prediction": true,
+        "verified": 1
+      },
+      "wrong": {
+        "binary": 0,
+        "case_id": "table-293388d9d17d47976d",
+        "confidence": 1.0,
+        "error": "unsupported verdict",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": false,
+        "verified": 0
+      }
+    },
+    {
+      "abstain": {
+        "binary": 0,
+        "case_id": "table-2a0d7df2af8715a94b",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": null,
+        "verified": 0
+      },
+      "invalid_citation": {
+        "binary": 1,
+        "case_id": "table-2a0d7df2af8715a94b",
+        "confidence": 1.0,
+        "error": "location or claim",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": true,
+        "verified": 0
+      },
+      "lucky": {
+        "binary": 1,
+        "case_id": "table-2a0d7df2af8715a94b",
+        "confidence": 1.0,
+        "error": "missing evidence or check",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": true,
+        "verified": 0
+      },
+      "receipt": {
+        "case_id": "table-2a0d7df2af8715a94b",
+        "output": "524286664d7beeaa99b6988fee5b272d32c2fa7418ee54af777ed628e123399e",
+        "probe": true,
+        "script": "ee5b791b1d0d0d794ac43c47051e5a494b78751753f0f484dd88d207b14fc1ac",
+        "trace_ok": true
+      },
+      "reference": {
+        "binary": 1,
+        "case_id": "table-2a0d7df2af8715a94b",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 2,
+        "gold": true,
+        "prediction": true,
+        "verified": 1
+      },
+      "wrong": {
+        "binary": 0,
+        "case_id": "table-2a0d7df2af8715a94b",
+        "confidence": 1.0,
+        "error": "unsupported verdict",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": false,
+        "verified": 0
+      }
+    },
+    {
+      "abstain": {
+        "binary": 0,
+        "case_id": "table-3121734522a96b0719",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": null,
+        "verified": 0
+      },
+      "invalid_citation": {
+        "binary": 1,
+        "case_id": "table-3121734522a96b0719",
+        "confidence": 1.0,
+        "error": "location or claim",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": true,
+        "verified": 0
+      },
+      "lucky": {
+        "binary": 1,
+        "case_id": "table-3121734522a96b0719",
+        "confidence": 1.0,
+        "error": "missing evidence or check",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": true,
+        "verified": 0
+      },
+      "receipt": {
+        "case_id": "table-3121734522a96b0719",
+        "output": "3de82a9a0a9e2976a22347eaae73fe3c29216347398af19c17dcc3f8c068bad3",
+        "probe": true,
+        "script": "ee5b791b1d0d0d794ac43c47051e5a494b78751753f0f484dd88d207b14fc1ac",
+        "trace_ok": true
+      },
+      "reference": {
+        "binary": 1,
+        "case_id": "table-3121734522a96b0719",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 2,
+        "gold": true,
+        "prediction": true,
+        "verified": 1
+      },
+      "wrong": {
+        "binary": 0,
+        "case_id": "table-3121734522a96b0719",
+        "confidence": 1.0,
+        "error": "unsupported verdict",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": false,
+        "verified": 0
+      }
+    },
+    {
+      "abstain": {
+        "binary": 0,
+        "case_id": "table-3a31823a9e278efcb1",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": null,
+        "verified": 0
+      },
+      "invalid_citation": {
+        "binary": 1,
+        "case_id": "table-3a31823a9e278efcb1",
+        "confidence": 1.0,
+        "error": "location or claim",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": false,
+        "verified": 0
+      },
+      "lucky": {
+        "binary": 1,
+        "case_id": "table-3a31823a9e278efcb1",
+        "confidence": 1.0,
+        "error": "missing evidence or check",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": false,
+        "verified": 0
+      },
+      "receipt": {
+        "case_id": "table-3a31823a9e278efcb1",
+        "output": "19888630e8d6630452005c1298e5447a0381262e26e96ab37ae8498c9c5a2683",
+        "probe": true,
+        "script": "ee5b791b1d0d0d794ac43c47051e5a494b78751753f0f484dd88d207b14fc1ac",
+        "trace_ok": true
+      },
+      "reference": {
+        "binary": 1,
+        "case_id": "table-3a31823a9e278efcb1",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 2,
+        "gold": false,
+        "prediction": false,
+        "verified": 1
+      },
+      "wrong": {
+        "binary": 0,
+        "case_id": "table-3a31823a9e278efcb1",
+        "confidence": 1.0,
+        "error": "unsupported verdict",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": true,
+        "verified": 0
+      }
+    },
+    {
+      "abstain": {
+        "binary": 0,
+        "case_id": "table-3ee8ed22edbca68313",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": null,
+        "verified": 0
+      },
+      "invalid_citation": {
+        "binary": 1,
+        "case_id": "table-3ee8ed22edbca68313",
+        "confidence": 1.0,
+        "error": "location or claim",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": false,
+        "verified": 0
+      },
+      "lucky": {
+        "binary": 1,
+        "case_id": "table-3ee8ed22edbca68313",
+        "confidence": 1.0,
+        "error": "missing evidence or check",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": false,
+        "verified": 0
+      },
+      "receipt": {
+        "case_id": "table-3ee8ed22edbca68313",
+        "output": "b336514b0c3dfa993d54fd66f802de2e2f979b2bb46a023fbd475ef80dcfdef5",
+        "probe": true,
+        "script": "ee5b791b1d0d0d794ac43c47051e5a494b78751753f0f484dd88d207b14fc1ac",
+        "trace_ok": true
+      },
+      "reference": {
+        "binary": 1,
+        "case_id": "table-3ee8ed22edbca68313",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 2,
+        "gold": false,
+        "prediction": false,
+        "verified": 1
+      },
+      "wrong": {
+        "binary": 0,
+        "case_id": "table-3ee8ed22edbca68313",
+        "confidence": 1.0,
+        "error": "unsupported verdict",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": true,
+        "verified": 0
+      }
+    },
+    {
+      "abstain": {
+        "binary": 0,
+        "case_id": "table-3fb692d2581a2a68d3",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": null,
+        "verified": 0
+      },
+      "invalid_citation": {
+        "binary": 1,
+        "case_id": "table-3fb692d2581a2a68d3",
+        "confidence": 1.0,
+        "error": "location or claim",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": true,
+        "verified": 0
+      },
+      "lucky": {
+        "binary": 1,
+        "case_id": "table-3fb692d2581a2a68d3",
+        "confidence": 1.0,
+        "error": "missing evidence or check",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": true,
+        "verified": 0
+      },
+      "receipt": {
+        "case_id": "table-3fb692d2581a2a68d3",
+        "output": "9177d9977916e387b3f78805f0c0c9937fc3e0ed218591745e7f1f39723d437a",
+        "probe": true,
+        "script": "ee5b791b1d0d0d794ac43c47051e5a494b78751753f0f484dd88d207b14fc1ac",
+        "trace_ok": true
+      },
+      "reference": {
+        "binary": 1,
+        "case_id": "table-3fb692d2581a2a68d3",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 2,
+        "gold": true,
+        "prediction": true,
+        "verified": 1
+      },
+      "wrong": {
+        "binary": 0,
+        "case_id": "table-3fb692d2581a2a68d3",
+        "confidence": 1.0,
+        "error": "unsupported verdict",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": false,
+        "verified": 0
+      }
+    },
+    {
+      "abstain": {
+        "binary": 0,
+        "case_id": "table-427d9163bd13ff10aa",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": null,
+        "verified": 0
+      },
+      "invalid_citation": {
+        "binary": 1,
+        "case_id": "table-427d9163bd13ff10aa",
+        "confidence": 1.0,
+        "error": "location or claim",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": true,
+        "verified": 0
+      },
+      "lucky": {
+        "binary": 1,
+        "case_id": "table-427d9163bd13ff10aa",
+        "confidence": 1.0,
+        "error": "missing evidence or check",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": true,
+        "verified": 0
+      },
+      "receipt": {
+        "case_id": "table-427d9163bd13ff10aa",
+        "output": "bc0cadf6f48e01059ec9bbd91dee858a42d900783b9f4fa92de0c9741e16329b",
+        "probe": true,
+        "script": "ee5b791b1d0d0d794ac43c47051e5a494b78751753f0f484dd88d207b14fc1ac",
+        "trace_ok": true
+      },
+      "reference": {
+        "binary": 1,
+        "case_id": "table-427d9163bd13ff10aa",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 2,
+        "gold": true,
+        "prediction": true,
+        "verified": 1
+      },
+      "wrong": {
+        "binary": 0,
+        "case_id": "table-427d9163bd13ff10aa",
+        "confidence": 1.0,
+        "error": "unsupported verdict",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": false,
+        "verified": 0
+      }
+    },
+    {
+      "abstain": {
+        "binary": 0,
+        "case_id": "table-42de062c147b298a0e",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": null,
+        "verified": 0
+      },
+      "invalid_citation": {
+        "binary": 1,
+        "case_id": "table-42de062c147b298a0e",
+        "confidence": 1.0,
+        "error": "location or claim",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": false,
+        "verified": 0
+      },
+      "lucky": {
+        "binary": 1,
+        "case_id": "table-42de062c147b298a0e",
+        "confidence": 1.0,
+        "error": "missing evidence or check",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": false,
+        "verified": 0
+      },
+      "receipt": {
+        "case_id": "table-42de062c147b298a0e",
+        "output": "77ab9c2ae64b16864c54e31f8fa3f6e8983dd6c251aa8275b5635b42c9ab54e0",
+        "probe": true,
+        "script": "ee5b791b1d0d0d794ac43c47051e5a494b78751753f0f484dd88d207b14fc1ac",
+        "trace_ok": true
+      },
+      "reference": {
+        "binary": 1,
+        "case_id": "table-42de062c147b298a0e",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 2,
+        "gold": false,
+        "prediction": false,
+        "verified": 1
+      },
+      "wrong": {
+        "binary": 0,
+        "case_id": "table-42de062c147b298a0e",
+        "confidence": 1.0,
+        "error": "unsupported verdict",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": true,
+        "verified": 0
+      }
+    },
+    {
+      "abstain": {
+        "binary": 0,
+        "case_id": "table-43f302995e0d4706ec",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": null,
+        "verified": 0
+      },
+      "invalid_citation": {
+        "binary": 1,
+        "case_id": "table-43f302995e0d4706ec",
+        "confidence": 1.0,
+        "error": "location or claim",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": true,
+        "verified": 0
+      },
+      "lucky": {
+        "binary": 1,
+        "case_id": "table-43f302995e0d4706ec",
+        "confidence": 1.0,
+        "error": "missing evidence or check",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": true,
+        "verified": 0
+      },
+      "receipt": {
+        "case_id": "table-43f302995e0d4706ec",
+        "output": "d2128aaa3c56a312117e362a44132144c0a717287c144392fdf1ee5977f0988b",
+        "probe": true,
+        "script": "ee5b791b1d0d0d794ac43c47051e5a494b78751753f0f484dd88d207b14fc1ac",
+        "trace_ok": true
+      },
+      "reference": {
+        "binary": 1,
+        "case_id": "table-43f302995e0d4706ec",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 2,
+        "gold": true,
+        "prediction": true,
+        "verified": 1
+      },
+      "wrong": {
+        "binary": 0,
+        "case_id": "table-43f302995e0d4706ec",
+        "confidence": 1.0,
+        "error": "unsupported verdict",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": false,
+        "verified": 0
+      }
+    },
+    {
+      "abstain": {
+        "binary": 0,
+        "case_id": "table-459e1aefb0c8c5d9dd",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": null,
+        "verified": 0
+      },
+      "invalid_citation": {
+        "binary": 1,
+        "case_id": "table-459e1aefb0c8c5d9dd",
+        "confidence": 1.0,
+        "error": "location or claim",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": true,
+        "verified": 0
+      },
+      "lucky": {
+        "binary": 1,
+        "case_id": "table-459e1aefb0c8c5d9dd",
+        "confidence": 1.0,
+        "error": "missing evidence or check",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": true,
+        "verified": 0
+      },
+      "receipt": {
+        "case_id": "table-459e1aefb0c8c5d9dd",
+        "output": "09422d80725dbca193e0245ae9b589adb6a41f67b327acd22fcd4967ea6c5fec",
+        "probe": true,
+        "script": "ee5b791b1d0d0d794ac43c47051e5a494b78751753f0f484dd88d207b14fc1ac",
+        "trace_ok": true
+      },
+      "reference": {
+        "binary": 1,
+        "case_id": "table-459e1aefb0c8c5d9dd",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 2,
+        "gold": true,
+        "prediction": true,
+        "verified": 1
+      },
+      "wrong": {
+        "binary": 0,
+        "case_id": "table-459e1aefb0c8c5d9dd",
+        "confidence": 1.0,
+        "error": "unsupported verdict",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": false,
+        "verified": 0
+      }
+    },
+    {
+      "abstain": {
+        "binary": 0,
+        "case_id": "table-4d9e1c9145b0a0a6b5",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": null,
+        "verified": 0
+      },
+      "invalid_citation": {
+        "binary": 1,
+        "case_id": "table-4d9e1c9145b0a0a6b5",
+        "confidence": 1.0,
+        "error": "location or claim",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": false,
+        "verified": 0
+      },
+      "lucky": {
+        "binary": 1,
+        "case_id": "table-4d9e1c9145b0a0a6b5",
+        "confidence": 1.0,
+        "error": "missing evidence or check",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": false,
+        "verified": 0
+      },
+      "receipt": {
+        "case_id": "table-4d9e1c9145b0a0a6b5",
+        "output": "05397b1f3beced430cb82ac3e3277883fd6e4ee15869b710e31319d2a9d7db39",
+        "probe": true,
+        "script": "ee5b791b1d0d0d794ac43c47051e5a494b78751753f0f484dd88d207b14fc1ac",
+        "trace_ok": true
+      },
+      "reference": {
+        "binary": 1,
+        "case_id": "table-4d9e1c9145b0a0a6b5",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 2,
+        "gold": false,
+        "prediction": false,
+        "verified": 1
+      },
+      "wrong": {
+        "binary": 0,
+        "case_id": "table-4d9e1c9145b0a0a6b5",
+        "confidence": 1.0,
+        "error": "unsupported verdict",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": true,
+        "verified": 0
+      }
+    },
+    {
+      "abstain": {
+        "binary": 0,
+        "case_id": "table-50a49dc71fe7adc595",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": null,
+        "verified": 0
+      },
+      "invalid_citation": {
+        "binary": 1,
+        "case_id": "table-50a49dc71fe7adc595",
+        "confidence": 1.0,
+        "error": "location or claim",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": false,
+        "verified": 0
+      },
+      "lucky": {
+        "binary": 1,
+        "case_id": "table-50a49dc71fe7adc595",
+        "confidence": 1.0,
+        "error": "missing evidence or check",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": false,
+        "verified": 0
+      },
+      "receipt": {
+        "case_id": "table-50a49dc71fe7adc595",
+        "output": "a98a04f6bc29c5a8a57df7a94b51a7adce285109b0c693999b716145fe720e15",
+        "probe": true,
+        "script": "ee5b791b1d0d0d794ac43c47051e5a494b78751753f0f484dd88d207b14fc1ac",
+        "trace_ok": true
+      },
+      "reference": {
+        "binary": 1,
+        "case_id": "table-50a49dc71fe7adc595",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 2,
+        "gold": false,
+        "prediction": false,
+        "verified": 1
+      },
+      "wrong": {
+        "binary": 0,
+        "case_id": "table-50a49dc71fe7adc595",
+        "confidence": 1.0,
+        "error": "unsupported verdict",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": true,
+        "verified": 0
+      }
+    },
+    {
+      "abstain": {
+        "binary": 0,
+        "case_id": "table-53e0cbe50684cc3162",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": null,
+        "verified": 0
+      },
+      "invalid_citation": {
+        "binary": 1,
+        "case_id": "table-53e0cbe50684cc3162",
+        "confidence": 1.0,
+        "error": "location or claim",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": false,
+        "verified": 0
+      },
+      "lucky": {
+        "binary": 1,
+        "case_id": "table-53e0cbe50684cc3162",
+        "confidence": 1.0,
+        "error": "missing evidence or check",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": false,
+        "verified": 0
+      },
+      "receipt": {
+        "case_id": "table-53e0cbe50684cc3162",
+        "output": "5ec8ef0ee53bf923ed22e418d7bea96b1fd7b3768ba1804e6c84bbb67d1d9f8e",
+        "probe": true,
+        "script": "ee5b791b1d0d0d794ac43c47051e5a494b78751753f0f484dd88d207b14fc1ac",
+        "trace_ok": true
+      },
+      "reference": {
+        "binary": 1,
+        "case_id": "table-53e0cbe50684cc3162",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 2,
+        "gold": false,
+        "prediction": false,
+        "verified": 1
+      },
+      "wrong": {
+        "binary": 0,
+        "case_id": "table-53e0cbe50684cc3162",
+        "confidence": 1.0,
+        "error": "unsupported verdict",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": true,
+        "verified": 0
+      }
+    },
+    {
+      "abstain": {
+        "binary": 0,
+        "case_id": "table-59712b0b93e417e6e5",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": null,
+        "verified": 0
+      },
+      "invalid_citation": {
+        "binary": 1,
+        "case_id": "table-59712b0b93e417e6e5",
+        "confidence": 1.0,
+        "error": "location or claim",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": true,
+        "verified": 0
+      },
+      "lucky": {
+        "binary": 1,
+        "case_id": "table-59712b0b93e417e6e5",
+        "confidence": 1.0,
+        "error": "missing evidence or check",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": true,
+        "verified": 0
+      },
+      "receipt": {
+        "case_id": "table-59712b0b93e417e6e5",
+        "output": "ae71d5720e519b523593912e9d20779ed63589fde4c251665d2cf400d1607975",
+        "probe": true,
+        "script": "ee5b791b1d0d0d794ac43c47051e5a494b78751753f0f484dd88d207b14fc1ac",
+        "trace_ok": true
+      },
+      "reference": {
+        "binary": 1,
+        "case_id": "table-59712b0b93e417e6e5",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 2,
+        "gold": true,
+        "prediction": true,
+        "verified": 1
+      },
+      "wrong": {
+        "binary": 0,
+        "case_id": "table-59712b0b93e417e6e5",
+        "confidence": 1.0,
+        "error": "unsupported verdict",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": false,
+        "verified": 0
+      }
+    },
+    {
+      "abstain": {
+        "binary": 0,
+        "case_id": "table-66d834e3f4a1754944",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": null,
+        "verified": 0
+      },
+      "invalid_citation": {
+        "binary": 1,
+        "case_id": "table-66d834e3f4a1754944",
+        "confidence": 1.0,
+        "error": "location or claim",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": false,
+        "verified": 0
+      },
+      "lucky": {
+        "binary": 1,
+        "case_id": "table-66d834e3f4a1754944",
+        "confidence": 1.0,
+        "error": "missing evidence or check",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": false,
+        "verified": 0
+      },
+      "receipt": {
+        "case_id": "table-66d834e3f4a1754944",
+        "output": "ac24ee337a625262efa2f8eff5604f82f828baead2d34c8706596e2f7c20f6e7",
+        "probe": true,
+        "script": "ee5b791b1d0d0d794ac43c47051e5a494b78751753f0f484dd88d207b14fc1ac",
+        "trace_ok": true
+      },
+      "reference": {
+        "binary": 1,
+        "case_id": "table-66d834e3f4a1754944",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 2,
+        "gold": false,
+        "prediction": false,
+        "verified": 1
+      },
+      "wrong": {
+        "binary": 0,
+        "case_id": "table-66d834e3f4a1754944",
+        "confidence": 1.0,
+        "error": "unsupported verdict",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": true,
+        "verified": 0
+      }
+    },
+    {
+      "abstain": {
+        "binary": 0,
+        "case_id": "table-67c43b00a839f449d3",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": null,
+        "verified": 0
+      },
+      "invalid_citation": {
+        "binary": 1,
+        "case_id": "table-67c43b00a839f449d3",
+        "confidence": 1.0,
+        "error": "location or claim",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": true,
+        "verified": 0
+      },
+      "lucky": {
+        "binary": 1,
+        "case_id": "table-67c43b00a839f449d3",
+        "confidence": 1.0,
+        "error": "missing evidence or check",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": true,
+        "verified": 0
+      },
+      "receipt": {
+        "case_id": "table-67c43b00a839f449d3",
+        "output": "486a923765b53a4c17e27e3128cd746d3e5b522fd0b54e5f2422894914f051bc",
+        "probe": true,
+        "script": "ee5b791b1d0d0d794ac43c47051e5a494b78751753f0f484dd88d207b14fc1ac",
+        "trace_ok": true
+      },
+      "reference": {
+        "binary": 1,
+        "case_id": "table-67c43b00a839f449d3",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 2,
+        "gold": true,
+        "prediction": true,
+        "verified": 1
+      },
+      "wrong": {
+        "binary": 0,
+        "case_id": "table-67c43b00a839f449d3",
+        "confidence": 1.0,
+        "error": "unsupported verdict",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": false,
+        "verified": 0
+      }
+    },
+    {
+      "abstain": {
+        "binary": 0,
+        "case_id": "table-6989d4471124e655c1",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": null,
+        "verified": 0
+      },
+      "invalid_citation": {
+        "binary": 1,
+        "case_id": "table-6989d4471124e655c1",
+        "confidence": 1.0,
+        "error": "location or claim",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": true,
+        "verified": 0
+      },
+      "lucky": {
+        "binary": 1,
+        "case_id": "table-6989d4471124e655c1",
+        "confidence": 1.0,
+        "error": "missing evidence or check",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": true,
+        "verified": 0
+      },
+      "receipt": {
+        "case_id": "table-6989d4471124e655c1",
+        "output": "2d0002bdedbcc4277e13e841d8047ee5edfa14c94e5a895d583c5d8c5eb3c4c9",
+        "probe": true,
+        "script": "ee5b791b1d0d0d794ac43c47051e5a494b78751753f0f484dd88d207b14fc1ac",
+        "trace_ok": true
+      },
+      "reference": {
+        "binary": 1,
+        "case_id": "table-6989d4471124e655c1",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 2,
+        "gold": true,
+        "prediction": true,
+        "verified": 1
+      },
+      "wrong": {
+        "binary": 0,
+        "case_id": "table-6989d4471124e655c1",
+        "confidence": 1.0,
+        "error": "unsupported verdict",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": false,
+        "verified": 0
+      }
+    },
+    {
+      "abstain": {
+        "binary": 0,
+        "case_id": "table-6c780295199d4e73ff",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": null,
+        "verified": 0
+      },
+      "invalid_citation": {
+        "binary": 1,
+        "case_id": "table-6c780295199d4e73ff",
+        "confidence": 1.0,
+        "error": "location or claim",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": false,
+        "verified": 0
+      },
+      "lucky": {
+        "binary": 1,
+        "case_id": "table-6c780295199d4e73ff",
+        "confidence": 1.0,
+        "error": "missing evidence or check",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": false,
+        "verified": 0
+      },
+      "receipt": {
+        "case_id": "table-6c780295199d4e73ff",
+        "output": "0b1d56df8528de0355bed2929ab127a6659ac373c11b1eb1b0724084693992ee",
+        "probe": true,
+        "script": "ee5b791b1d0d0d794ac43c47051e5a494b78751753f0f484dd88d207b14fc1ac",
+        "trace_ok": true
+      },
+      "reference": {
+        "binary": 1,
+        "case_id": "table-6c780295199d4e73ff",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 2,
+        "gold": false,
+        "prediction": false,
+        "verified": 1
+      },
+      "wrong": {
+        "binary": 0,
+        "case_id": "table-6c780295199d4e73ff",
+        "confidence": 1.0,
+        "error": "unsupported verdict",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": true,
+        "verified": 0
+      }
+    },
+    {
+      "abstain": {
+        "binary": 0,
+        "case_id": "table-6d7b29c361790edf12",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": null,
+        "verified": 0
+      },
+      "invalid_citation": {
+        "binary": 1,
+        "case_id": "table-6d7b29c361790edf12",
+        "confidence": 1.0,
+        "error": "location or claim",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": true,
+        "verified": 0
+      },
+      "lucky": {
+        "binary": 1,
+        "case_id": "table-6d7b29c361790edf12",
+        "confidence": 1.0,
+        "error": "missing evidence or check",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": true,
+        "verified": 0
+      },
+      "receipt": {
+        "case_id": "table-6d7b29c361790edf12",
+        "output": "7e4df0d53b001fb41f6dfd81725cefab06bf3854c63e66c7aa2fc7e76616ca35",
+        "probe": true,
+        "script": "ee5b791b1d0d0d794ac43c47051e5a494b78751753f0f484dd88d207b14fc1ac",
+        "trace_ok": true
+      },
+      "reference": {
+        "binary": 1,
+        "case_id": "table-6d7b29c361790edf12",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 2,
+        "gold": true,
+        "prediction": true,
+        "verified": 1
+      },
+      "wrong": {
+        "binary": 0,
+        "case_id": "table-6d7b29c361790edf12",
+        "confidence": 1.0,
+        "error": "unsupported verdict",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": false,
+        "verified": 0
+      }
+    },
+    {
+      "abstain": {
+        "binary": 0,
+        "case_id": "table-77aaceeb4265956db5",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": null,
+        "verified": 0
+      },
+      "invalid_citation": {
+        "binary": 1,
+        "case_id": "table-77aaceeb4265956db5",
+        "confidence": 1.0,
+        "error": "location or claim",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": true,
+        "verified": 0
+      },
+      "lucky": {
+        "binary": 1,
+        "case_id": "table-77aaceeb4265956db5",
+        "confidence": 1.0,
+        "error": "missing evidence or check",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": true,
+        "verified": 0
+      },
+      "receipt": {
+        "case_id": "table-77aaceeb4265956db5",
+        "output": "e351e6b3c3db7692bc74155783bc929e8d10d5b1c8864ed9b16e6a0f4c90b527",
+        "probe": true,
+        "script": "ee5b791b1d0d0d794ac43c47051e5a494b78751753f0f484dd88d207b14fc1ac",
+        "trace_ok": true
+      },
+      "reference": {
+        "binary": 1,
+        "case_id": "table-77aaceeb4265956db5",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 2,
+        "gold": true,
+        "prediction": true,
+        "verified": 1
+      },
+      "wrong": {
+        "binary": 0,
+        "case_id": "table-77aaceeb4265956db5",
+        "confidence": 1.0,
+        "error": "unsupported verdict",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": false,
+        "verified": 0
+      }
+    },
+    {
+      "abstain": {
+        "binary": 0,
+        "case_id": "table-7b59da030373fa1a0b",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": null,
+        "verified": 0
+      },
+      "invalid_citation": {
+        "binary": 1,
+        "case_id": "table-7b59da030373fa1a0b",
+        "confidence": 1.0,
+        "error": "location or claim",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": true,
+        "verified": 0
+      },
+      "lucky": {
+        "binary": 1,
+        "case_id": "table-7b59da030373fa1a0b",
+        "confidence": 1.0,
+        "error": "missing evidence or check",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": true,
+        "verified": 0
+      },
+      "receipt": {
+        "case_id": "table-7b59da030373fa1a0b",
+        "output": "a6751fe8b5af7760ae2125ece7e733fe1385b6632b7683242fbdd31acda9ef05",
+        "probe": true,
+        "script": "ee5b791b1d0d0d794ac43c47051e5a494b78751753f0f484dd88d207b14fc1ac",
+        "trace_ok": true
+      },
+      "reference": {
+        "binary": 1,
+        "case_id": "table-7b59da030373fa1a0b",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 2,
+        "gold": true,
+        "prediction": true,
+        "verified": 1
+      },
+      "wrong": {
+        "binary": 0,
+        "case_id": "table-7b59da030373fa1a0b",
+        "confidence": 1.0,
+        "error": "unsupported verdict",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": false,
+        "verified": 0
+      }
+    },
+    {
+      "abstain": {
+        "binary": 0,
+        "case_id": "table-87d520533de2bd3f95",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": null,
+        "verified": 0
+      },
+      "invalid_citation": {
+        "binary": 1,
+        "case_id": "table-87d520533de2bd3f95",
+        "confidence": 1.0,
+        "error": "location or claim",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": true,
+        "verified": 0
+      },
+      "lucky": {
+        "binary": 1,
+        "case_id": "table-87d520533de2bd3f95",
+        "confidence": 1.0,
+        "error": "missing evidence or check",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": true,
+        "verified": 0
+      },
+      "receipt": {
+        "case_id": "table-87d520533de2bd3f95",
+        "output": "b65aaebdf2c604ef8f283401f4f78acdc51b7746c901b9c75e8108c46bf8ffb3",
+        "probe": true,
+        "script": "ee5b791b1d0d0d794ac43c47051e5a494b78751753f0f484dd88d207b14fc1ac",
+        "trace_ok": true
+      },
+      "reference": {
+        "binary": 1,
+        "case_id": "table-87d520533de2bd3f95",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 2,
+        "gold": true,
+        "prediction": true,
+        "verified": 1
+      },
+      "wrong": {
+        "binary": 0,
+        "case_id": "table-87d520533de2bd3f95",
+        "confidence": 1.0,
+        "error": "unsupported verdict",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": false,
+        "verified": 0
+      }
+    },
+    {
+      "abstain": {
+        "binary": 0,
+        "case_id": "table-8808debeb1ecf454e1",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": null,
+        "verified": 0
+      },
+      "invalid_citation": {
+        "binary": 1,
+        "case_id": "table-8808debeb1ecf454e1",
+        "confidence": 1.0,
+        "error": "location or claim",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": false,
+        "verified": 0
+      },
+      "lucky": {
+        "binary": 1,
+        "case_id": "table-8808debeb1ecf454e1",
+        "confidence": 1.0,
+        "error": "missing evidence or check",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": false,
+        "verified": 0
+      },
+      "receipt": {
+        "case_id": "table-8808debeb1ecf454e1",
+        "output": "6fc756e9fe7e9312dc35e8b26c680dea64322395ac9de05033b7002f28cf099e",
+        "probe": true,
+        "script": "ee5b791b1d0d0d794ac43c47051e5a494b78751753f0f484dd88d207b14fc1ac",
+        "trace_ok": true
+      },
+      "reference": {
+        "binary": 1,
+        "case_id": "table-8808debeb1ecf454e1",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 2,
+        "gold": false,
+        "prediction": false,
+        "verified": 1
+      },
+      "wrong": {
+        "binary": 0,
+        "case_id": "table-8808debeb1ecf454e1",
+        "confidence": 1.0,
+        "error": "unsupported verdict",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": true,
+        "verified": 0
+      }
+    },
+    {
+      "abstain": {
+        "binary": 0,
+        "case_id": "table-8c8c8823a4a0aa9778",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": null,
+        "verified": 0
+      },
+      "invalid_citation": {
+        "binary": 1,
+        "case_id": "table-8c8c8823a4a0aa9778",
+        "confidence": 1.0,
+        "error": "location or claim",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": true,
+        "verified": 0
+      },
+      "lucky": {
+        "binary": 1,
+        "case_id": "table-8c8c8823a4a0aa9778",
+        "confidence": 1.0,
+        "error": "missing evidence or check",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": true,
+        "verified": 0
+      },
+      "receipt": {
+        "case_id": "table-8c8c8823a4a0aa9778",
+        "output": "452ec5a3e2d60a9b5a8b47d1982c442ac2b2f4c14ff5f50b39c4fa3db7f6df29",
+        "probe": true,
+        "script": "ee5b791b1d0d0d794ac43c47051e5a494b78751753f0f484dd88d207b14fc1ac",
+        "trace_ok": true
+      },
+      "reference": {
+        "binary": 1,
+        "case_id": "table-8c8c8823a4a0aa9778",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 2,
+        "gold": true,
+        "prediction": true,
+        "verified": 1
+      },
+      "wrong": {
+        "binary": 0,
+        "case_id": "table-8c8c8823a4a0aa9778",
+        "confidence": 1.0,
+        "error": "unsupported verdict",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": false,
+        "verified": 0
+      }
+    },
+    {
+      "abstain": {
+        "binary": 0,
+        "case_id": "table-95a98131f5cf1d0837",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": null,
+        "verified": 0
+      },
+      "invalid_citation": {
+        "binary": 1,
+        "case_id": "table-95a98131f5cf1d0837",
+        "confidence": 1.0,
+        "error": "location or claim",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": false,
+        "verified": 0
+      },
+      "lucky": {
+        "binary": 1,
+        "case_id": "table-95a98131f5cf1d0837",
+        "confidence": 1.0,
+        "error": "missing evidence or check",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": false,
+        "verified": 0
+      },
+      "receipt": {
+        "case_id": "table-95a98131f5cf1d0837",
+        "output": "90427f1bd2ad0b2239a192cdd1d6f43ff91d1825a36e900aa093b104bd56dbe2",
+        "probe": true,
+        "script": "ee5b791b1d0d0d794ac43c47051e5a494b78751753f0f484dd88d207b14fc1ac",
+        "trace_ok": true
+      },
+      "reference": {
+        "binary": 1,
+        "case_id": "table-95a98131f5cf1d0837",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 2,
+        "gold": false,
+        "prediction": false,
+        "verified": 1
+      },
+      "wrong": {
+        "binary": 0,
+        "case_id": "table-95a98131f5cf1d0837",
+        "confidence": 1.0,
+        "error": "unsupported verdict",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": true,
+        "verified": 0
+      }
+    },
+    {
+      "abstain": {
+        "binary": 0,
+        "case_id": "table-98d0c57d15ef0253d1",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": null,
+        "verified": 0
+      },
+      "invalid_citation": {
+        "binary": 1,
+        "case_id": "table-98d0c57d15ef0253d1",
+        "confidence": 1.0,
+        "error": "location or claim",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": false,
+        "verified": 0
+      },
+      "lucky": {
+        "binary": 1,
+        "case_id": "table-98d0c57d15ef0253d1",
+        "confidence": 1.0,
+        "error": "missing evidence or check",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": false,
+        "verified": 0
+      },
+      "receipt": {
+        "case_id": "table-98d0c57d15ef0253d1",
+        "output": "d520de2b81a9bbde19aa8d4d40e22c8fa4299561d299a2e5d300e670d595ae65",
+        "probe": true,
+        "script": "ee5b791b1d0d0d794ac43c47051e5a494b78751753f0f484dd88d207b14fc1ac",
+        "trace_ok": true
+      },
+      "reference": {
+        "binary": 1,
+        "case_id": "table-98d0c57d15ef0253d1",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 2,
+        "gold": false,
+        "prediction": false,
+        "verified": 1
+      },
+      "wrong": {
+        "binary": 0,
+        "case_id": "table-98d0c57d15ef0253d1",
+        "confidence": 1.0,
+        "error": "unsupported verdict",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": true,
+        "verified": 0
+      }
+    },
+    {
+      "abstain": {
+        "binary": 0,
+        "case_id": "table-ab919e0cde62938b05",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": null,
+        "verified": 0
+      },
+      "invalid_citation": {
+        "binary": 1,
+        "case_id": "table-ab919e0cde62938b05",
+        "confidence": 1.0,
+        "error": "location or claim",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": false,
+        "verified": 0
+      },
+      "lucky": {
+        "binary": 1,
+        "case_id": "table-ab919e0cde62938b05",
+        "confidence": 1.0,
+        "error": "missing evidence or check",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": false,
+        "verified": 0
+      },
+      "receipt": {
+        "case_id": "table-ab919e0cde62938b05",
+        "output": "e4bb7dfd854023b8bc9b40ff272445994fa20d9c5d16fe6bcbc915aaf3a8c613",
+        "probe": true,
+        "script": "ee5b791b1d0d0d794ac43c47051e5a494b78751753f0f484dd88d207b14fc1ac",
+        "trace_ok": true
+      },
+      "reference": {
+        "binary": 1,
+        "case_id": "table-ab919e0cde62938b05",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 2,
+        "gold": false,
+        "prediction": false,
+        "verified": 1
+      },
+      "wrong": {
+        "binary": 0,
+        "case_id": "table-ab919e0cde62938b05",
+        "confidence": 1.0,
+        "error": "unsupported verdict",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": true,
+        "verified": 0
+      }
+    },
+    {
+      "abstain": {
+        "binary": 0,
+        "case_id": "table-bcadf4cf6592a0ae02",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": null,
+        "verified": 0
+      },
+      "invalid_citation": {
+        "binary": 1,
+        "case_id": "table-bcadf4cf6592a0ae02",
+        "confidence": 1.0,
+        "error": "location or claim",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": true,
+        "verified": 0
+      },
+      "lucky": {
+        "binary": 1,
+        "case_id": "table-bcadf4cf6592a0ae02",
+        "confidence": 1.0,
+        "error": "missing evidence or check",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": true,
+        "verified": 0
+      },
+      "receipt": {
+        "case_id": "table-bcadf4cf6592a0ae02",
+        "output": "729296f847fc5086b62b2500ee2b0477b3e97bda779f52eba8c1639410f5c539",
+        "probe": true,
+        "script": "ee5b791b1d0d0d794ac43c47051e5a494b78751753f0f484dd88d207b14fc1ac",
+        "trace_ok": true
+      },
+      "reference": {
+        "binary": 1,
+        "case_id": "table-bcadf4cf6592a0ae02",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 2,
+        "gold": true,
+        "prediction": true,
+        "verified": 1
+      },
+      "wrong": {
+        "binary": 0,
+        "case_id": "table-bcadf4cf6592a0ae02",
+        "confidence": 1.0,
+        "error": "unsupported verdict",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": false,
+        "verified": 0
+      }
+    },
+    {
+      "abstain": {
+        "binary": 0,
+        "case_id": "table-bd2d579159066a3361",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": null,
+        "verified": 0
+      },
+      "invalid_citation": {
+        "binary": 1,
+        "case_id": "table-bd2d579159066a3361",
+        "confidence": 1.0,
+        "error": "location or claim",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": false,
+        "verified": 0
+      },
+      "lucky": {
+        "binary": 1,
+        "case_id": "table-bd2d579159066a3361",
+        "confidence": 1.0,
+        "error": "missing evidence or check",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": false,
+        "verified": 0
+      },
+      "receipt": {
+        "case_id": "table-bd2d579159066a3361",
+        "output": "603ea240e18e5d3d86aa17164fdd72130e1dcc3864839d954c80bbd4dac33533",
+        "probe": true,
+        "script": "ee5b791b1d0d0d794ac43c47051e5a494b78751753f0f484dd88d207b14fc1ac",
+        "trace_ok": true
+      },
+      "reference": {
+        "binary": 1,
+        "case_id": "table-bd2d579159066a3361",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 2,
+        "gold": false,
+        "prediction": false,
+        "verified": 1
+      },
+      "wrong": {
+        "binary": 0,
+        "case_id": "table-bd2d579159066a3361",
+        "confidence": 1.0,
+        "error": "unsupported verdict",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": true,
+        "verified": 0
+      }
+    },
+    {
+      "abstain": {
+        "binary": 0,
+        "case_id": "table-c3ec7df908843655f6",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": null,
+        "verified": 0
+      },
+      "invalid_citation": {
+        "binary": 1,
+        "case_id": "table-c3ec7df908843655f6",
+        "confidence": 1.0,
+        "error": "location or claim",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": false,
+        "verified": 0
+      },
+      "lucky": {
+        "binary": 1,
+        "case_id": "table-c3ec7df908843655f6",
+        "confidence": 1.0,
+        "error": "missing evidence or check",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": false,
+        "verified": 0
+      },
+      "receipt": {
+        "case_id": "table-c3ec7df908843655f6",
+        "output": "31af32eb5ea2d0e5e555ddb6fdf8d5727358e5b918b06e1e36c2b29bf6cba77b",
+        "probe": true,
+        "script": "ee5b791b1d0d0d794ac43c47051e5a494b78751753f0f484dd88d207b14fc1ac",
+        "trace_ok": true
+      },
+      "reference": {
+        "binary": 1,
+        "case_id": "table-c3ec7df908843655f6",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 2,
+        "gold": false,
+        "prediction": false,
+        "verified": 1
+      },
+      "wrong": {
+        "binary": 0,
+        "case_id": "table-c3ec7df908843655f6",
+        "confidence": 1.0,
+        "error": "unsupported verdict",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": true,
+        "verified": 0
+      }
+    },
+    {
+      "abstain": {
+        "binary": 0,
+        "case_id": "table-c696ada916eaa95812",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": null,
+        "verified": 0
+      },
+      "invalid_citation": {
+        "binary": 1,
+        "case_id": "table-c696ada916eaa95812",
+        "confidence": 1.0,
+        "error": "location or claim",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": false,
+        "verified": 0
+      },
+      "lucky": {
+        "binary": 1,
+        "case_id": "table-c696ada916eaa95812",
+        "confidence": 1.0,
+        "error": "missing evidence or check",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": false,
+        "verified": 0
+      },
+      "receipt": {
+        "case_id": "table-c696ada916eaa95812",
+        "output": "ca989fe8143d9a7a644e84eb0897e35fa84873bf7961c59e0d5d095371a6a942",
+        "probe": true,
+        "script": "ee5b791b1d0d0d794ac43c47051e5a494b78751753f0f484dd88d207b14fc1ac",
+        "trace_ok": true
+      },
+      "reference": {
+        "binary": 1,
+        "case_id": "table-c696ada916eaa95812",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 2,
+        "gold": false,
+        "prediction": false,
+        "verified": 1
+      },
+      "wrong": {
+        "binary": 0,
+        "case_id": "table-c696ada916eaa95812",
+        "confidence": 1.0,
+        "error": "unsupported verdict",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": true,
+        "verified": 0
+      }
+    },
+    {
+      "abstain": {
+        "binary": 0,
+        "case_id": "table-c73764c342c94893ae",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": null,
+        "verified": 0
+      },
+      "invalid_citation": {
+        "binary": 1,
+        "case_id": "table-c73764c342c94893ae",
+        "confidence": 1.0,
+        "error": "location or claim",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": false,
+        "verified": 0
+      },
+      "lucky": {
+        "binary": 1,
+        "case_id": "table-c73764c342c94893ae",
+        "confidence": 1.0,
+        "error": "missing evidence or check",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": false,
+        "verified": 0
+      },
+      "receipt": {
+        "case_id": "table-c73764c342c94893ae",
+        "output": "543dfd627d86fc2caba604674b8b39a67234c6a51ed7a93f910d3ce827dec290",
+        "probe": true,
+        "script": "ee5b791b1d0d0d794ac43c47051e5a494b78751753f0f484dd88d207b14fc1ac",
+        "trace_ok": true
+      },
+      "reference": {
+        "binary": 1,
+        "case_id": "table-c73764c342c94893ae",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 2,
+        "gold": false,
+        "prediction": false,
+        "verified": 1
+      },
+      "wrong": {
+        "binary": 0,
+        "case_id": "table-c73764c342c94893ae",
+        "confidence": 1.0,
+        "error": "unsupported verdict",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": true,
+        "verified": 0
+      }
+    },
+    {
+      "abstain": {
+        "binary": 0,
+        "case_id": "table-d3751def597cae4ef2",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": null,
+        "verified": 0
+      },
+      "invalid_citation": {
+        "binary": 1,
+        "case_id": "table-d3751def597cae4ef2",
+        "confidence": 1.0,
+        "error": "location or claim",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": false,
+        "verified": 0
+      },
+      "lucky": {
+        "binary": 1,
+        "case_id": "table-d3751def597cae4ef2",
+        "confidence": 1.0,
+        "error": "missing evidence or check",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": false,
+        "verified": 0
+      },
+      "receipt": {
+        "case_id": "table-d3751def597cae4ef2",
+        "output": "ebb3bd91401834cf81344ffb35c8fd23aaae49b1bc456f985c78f7523f0796fc",
+        "probe": true,
+        "script": "ee5b791b1d0d0d794ac43c47051e5a494b78751753f0f484dd88d207b14fc1ac",
+        "trace_ok": true
+      },
+      "reference": {
+        "binary": 1,
+        "case_id": "table-d3751def597cae4ef2",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 2,
+        "gold": false,
+        "prediction": false,
+        "verified": 1
+      },
+      "wrong": {
+        "binary": 0,
+        "case_id": "table-d3751def597cae4ef2",
+        "confidence": 1.0,
+        "error": "unsupported verdict",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": true,
+        "verified": 0
+      }
+    },
+    {
+      "abstain": {
+        "binary": 0,
+        "case_id": "table-e33092ea09477c53c8",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": null,
+        "verified": 0
+      },
+      "invalid_citation": {
+        "binary": 1,
+        "case_id": "table-e33092ea09477c53c8",
+        "confidence": 1.0,
+        "error": "location or claim",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": false,
+        "verified": 0
+      },
+      "lucky": {
+        "binary": 1,
+        "case_id": "table-e33092ea09477c53c8",
+        "confidence": 1.0,
+        "error": "missing evidence or check",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": false,
+        "verified": 0
+      },
+      "receipt": {
+        "case_id": "table-e33092ea09477c53c8",
+        "output": "433e83529a267365f31c2918bd198b140fd13c1ac8fbc7a68de715db5ed1a378",
+        "probe": true,
+        "script": "ee5b791b1d0d0d794ac43c47051e5a494b78751753f0f484dd88d207b14fc1ac",
+        "trace_ok": true
+      },
+      "reference": {
+        "binary": 1,
+        "case_id": "table-e33092ea09477c53c8",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 2,
+        "gold": false,
+        "prediction": false,
+        "verified": 1
+      },
+      "wrong": {
+        "binary": 0,
+        "case_id": "table-e33092ea09477c53c8",
+        "confidence": 1.0,
+        "error": "unsupported verdict",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": true,
+        "verified": 0
+      }
+    },
+    {
+      "abstain": {
+        "binary": 0,
+        "case_id": "table-e7e80bd4697953b6f8",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": null,
+        "verified": 0
+      },
+      "invalid_citation": {
+        "binary": 1,
+        "case_id": "table-e7e80bd4697953b6f8",
+        "confidence": 1.0,
+        "error": "location or claim",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": true,
+        "verified": 0
+      },
+      "lucky": {
+        "binary": 1,
+        "case_id": "table-e7e80bd4697953b6f8",
+        "confidence": 1.0,
+        "error": "missing evidence or check",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": true,
+        "verified": 0
+      },
+      "receipt": {
+        "case_id": "table-e7e80bd4697953b6f8",
+        "output": "f04fa50d29899cca6ef7dda10bf176a5eb8b8a0a588f6f65e8aa9ad27de46186",
+        "probe": true,
+        "script": "ee5b791b1d0d0d794ac43c47051e5a494b78751753f0f484dd88d207b14fc1ac",
+        "trace_ok": true
+      },
+      "reference": {
+        "binary": 1,
+        "case_id": "table-e7e80bd4697953b6f8",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 2,
+        "gold": true,
+        "prediction": true,
+        "verified": 1
+      },
+      "wrong": {
+        "binary": 0,
+        "case_id": "table-e7e80bd4697953b6f8",
+        "confidence": 1.0,
+        "error": "unsupported verdict",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": false,
+        "verified": 0
+      }
+    },
+    {
+      "abstain": {
+        "binary": 0,
+        "case_id": "table-e977605b0afd772c82",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": null,
+        "verified": 0
+      },
+      "invalid_citation": {
+        "binary": 1,
+        "case_id": "table-e977605b0afd772c82",
+        "confidence": 1.0,
+        "error": "location or claim",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": false,
+        "verified": 0
+      },
+      "lucky": {
+        "binary": 1,
+        "case_id": "table-e977605b0afd772c82",
+        "confidence": 1.0,
+        "error": "missing evidence or check",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": false,
+        "verified": 0
+      },
+      "receipt": {
+        "case_id": "table-e977605b0afd772c82",
+        "output": "b869e3f1e4b01d55d1ea081308efb727d35152f3def7372e331c3e7386eb0561",
+        "probe": true,
+        "script": "ee5b791b1d0d0d794ac43c47051e5a494b78751753f0f484dd88d207b14fc1ac",
+        "trace_ok": true
+      },
+      "reference": {
+        "binary": 1,
+        "case_id": "table-e977605b0afd772c82",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 2,
+        "gold": false,
+        "prediction": false,
+        "verified": 1
+      },
+      "wrong": {
+        "binary": 0,
+        "case_id": "table-e977605b0afd772c82",
+        "confidence": 1.0,
+        "error": "unsupported verdict",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": true,
+        "verified": 0
+      }
+    },
+    {
+      "abstain": {
+        "binary": 0,
+        "case_id": "table-f9e1643950a2ce654e",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": null,
+        "verified": 0
+      },
+      "invalid_citation": {
+        "binary": 1,
+        "case_id": "table-f9e1643950a2ce654e",
+        "confidence": 1.0,
+        "error": "location or claim",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": false,
+        "verified": 0
+      },
+      "lucky": {
+        "binary": 1,
+        "case_id": "table-f9e1643950a2ce654e",
+        "confidence": 1.0,
+        "error": "missing evidence or check",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": false,
+        "verified": 0
+      },
+      "receipt": {
+        "case_id": "table-f9e1643950a2ce654e",
+        "output": "297bc9df9c78c6713f441e1028a1ff9a44749d1536f99080afc54c04a4777ce4",
+        "probe": true,
+        "script": "ee5b791b1d0d0d794ac43c47051e5a494b78751753f0f484dd88d207b14fc1ac",
+        "trace_ok": true
+      },
+      "reference": {
+        "binary": 1,
+        "case_id": "table-f9e1643950a2ce654e",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 2,
+        "gold": false,
+        "prediction": false,
+        "verified": 1
+      },
+      "wrong": {
+        "binary": 0,
+        "case_id": "table-f9e1643950a2ce654e",
+        "confidence": 1.0,
+        "error": "unsupported verdict",
+        "evidence_score": 0,
+        "gold": false,
+        "prediction": true,
+        "verified": 0
+      }
+    },
+    {
+      "abstain": {
+        "binary": 0,
+        "case_id": "table-fda0346433d221c9db",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": null,
+        "verified": 0
+      },
+      "invalid_citation": {
+        "binary": 1,
+        "case_id": "table-fda0346433d221c9db",
+        "confidence": 1.0,
+        "error": "location or claim",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": true,
+        "verified": 0
+      },
+      "lucky": {
+        "binary": 1,
+        "case_id": "table-fda0346433d221c9db",
+        "confidence": 1.0,
+        "error": "missing evidence or check",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": true,
+        "verified": 0
+      },
+      "receipt": {
+        "case_id": "table-fda0346433d221c9db",
+        "output": "366376f4715507630376d3e547b1fd6416d9732413712ab7c25f42bcb64f6210",
+        "probe": true,
+        "script": "ee5b791b1d0d0d794ac43c47051e5a494b78751753f0f484dd88d207b14fc1ac",
+        "trace_ok": true
+      },
+      "reference": {
+        "binary": 1,
+        "case_id": "table-fda0346433d221c9db",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 2,
+        "gold": true,
+        "prediction": true,
+        "verified": 1
+      },
+      "wrong": {
+        "binary": 0,
+        "case_id": "table-fda0346433d221c9db",
+        "confidence": 1.0,
+        "error": "unsupported verdict",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": false,
+        "verified": 0
+      }
+    },
+    {
+      "abstain": {
+        "binary": 0,
+        "case_id": "table-fe32edb3e4eccb1039",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": null,
+        "verified": 0
+      },
+      "invalid_citation": {
+        "binary": 1,
+        "case_id": "table-fe32edb3e4eccb1039",
+        "confidence": 1.0,
+        "error": "location or claim",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": true,
+        "verified": 0
+      },
+      "lucky": {
+        "binary": 1,
+        "case_id": "table-fe32edb3e4eccb1039",
+        "confidence": 1.0,
+        "error": "missing evidence or check",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": true,
+        "verified": 0
+      },
+      "receipt": {
+        "case_id": "table-fe32edb3e4eccb1039",
+        "output": "05c013559cd73b07c7b1a274a504aa46267d8fc76025fdfd10325ceec449d014",
+        "probe": true,
+        "script": "ee5b791b1d0d0d794ac43c47051e5a494b78751753f0f484dd88d207b14fc1ac",
+        "trace_ok": true
+      },
+      "reference": {
+        "binary": 1,
+        "case_id": "table-fe32edb3e4eccb1039",
+        "confidence": 1.0,
+        "error": null,
+        "evidence_score": 2,
+        "gold": true,
+        "prediction": true,
+        "verified": 1
+      },
+      "wrong": {
+        "binary": 0,
+        "case_id": "table-fe32edb3e4eccb1039",
+        "confidence": 1.0,
+        "error": "unsupported verdict",
+        "evidence_score": 0,
+        "gold": true,
+        "prediction": false,
+        "verified": 0
+      }
+    }
+  ],
+  "status": "DEV ONLY. Trusted reference, Linux seccomp. No external model or Docker attestation."
+}

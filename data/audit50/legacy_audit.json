@@ -1,0 +1,41 @@
+{
+  "abstract_length": {
+    "negative_control": 1505.6,
+    "positive_screened": 1542.2
+  },
+  "closed_forensic_gate": "BLOCKED",
+  "epmc_doi_and_abstract_matches": 10,
+  "exact_quotes": 16,
+  "fallback_controls": 1,
+  "families_with_closed_runs": 0,
+  "hashes": {
+    "README.md": "ba0aa32b6424259936475a300bde93c56ce8ce202e63756d2dcdbc47c29388c1",
+    "cases.jsonl": "24ae1b7a157bfe0024a0b2708415d3946afe9e1cbdac1ad876773c4eb447a811",
+    "inputs.jsonl": "72a7ed3b3617f71d5242b7f70e02a018d2846468697476be2245362b491458b5",
+    "leaderboard.json": "2aef57a9905ac14c0d521c7c9b88970b998922e655d0833609fccc43df903fb4",
+    "leaky_model_outputs.jsonl": "822227d1e32fa5c50c763441f7179b2e14c06ed8aef360155917f246bf8f75c7",
+    "leaky_score.json": "0aa43a4a1b1cde58e149ae7d82289afbe3525db97b54ccf43ce65fc0fc2f4cec",
+    "model_outputs.jsonl": "2a868ac35da4b4484ef9ee17d92b633781085ca240453ad8af29e5ae44e452c8",
+    "score.json": "7dc100472e0146fe171b9135695c28b63b08b6bcb557c5b0c9ee331f774aa25b",
+    "source_manifest.json": "5335d307ebde2688255d4fd8b827853d79eccf7478273181fede2b9d19c9983d"
+  },
+  "n": 10,
+  "original_control_pool_frozen": false,
+  "pilot_hash_used_as_raw_manifest": true,
+  "projection_and_marker_checks": "pass",
+  "public_shuffle_inversion_hits": 10,
+  "recomputed": {
+    "accuracy": 0.6,
+    "balanced_accuracy": 0.6,
+    "brier_score": 0.27090000000000003,
+    "coverage": 0.8,
+    "log_loss": 0.8362801961160737,
+    "macro_f1": 0.65,
+    "selective_accuracy": 0.75
+  },
+  "same_500_paper_links": true,
+  "screened500_membership_matches": 10,
+  "summary_changes": 158,
+  "titlecase_predicts_screened_hits": 9,
+  "upstream": "e3f3cfb3a3d22a26b78e188a2ca1ce161865f79b"
+}

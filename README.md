@@ -1,6 +1,10 @@
 # Scientific fraud benchmark
 
-## Current status
+## Independent audit and 50-task development suite
+
+See [the audit and reproduction guide](docs/audit50.md) for the issue #2 review, cell ledger and offline tests. Run `make audit50` on Linux with Python 3.11+ and libseccomp. The new table exercises and separate screening records are development material. The old score below is historical. A deterministic shortcut recovers every label from the published ordering protocol.
+
+## Original Track S status
 
 The leakage-fixed 10-task MVP is complete and reproducible. It contains five `positive_screened` papers and five `negative_control` papers, a frozen gold file, model-visible inputs, one formal `gpt-6-luna` run, a deterministic verifier, and a leaderboard score.
 

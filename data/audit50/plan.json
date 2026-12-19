@@ -1,0 +1,427 @@
+[
+  {
+    "d": "0304903",
+    "edit": false,
+    "hits": 1,
+    "kind": "interval",
+    "size": 26,
+    "table": 3
+  },
+  {
+    "d": "0308634",
+    "edit": false,
+    "hits": 1,
+    "kind": "interval",
+    "size": 17,
+    "table": 4
+  },
+  {
+    "d": "0310225",
+    "edit": false,
+    "hits": 1,
+    "kind": "interval",
+    "size": 26,
+    "table": 5
+  },
+  {
+    "d": "0313996",
+    "edit": false,
+    "hits": 1,
+    "kind": "interval",
+    "size": 80,
+    "table": 4
+  },
+  {
+    "d": "0315121",
+    "edit": false,
+    "hits": 1,
+    "kind": "interval",
+    "size": 52,
+    "table": 3
+  },
+  {
+    "d": "0319432",
+    "edit": false,
+    "hits": 1,
+    "kind": "interval",
+    "size": 48,
+    "table": 4
+  },
+  {
+    "d": "0323387",
+    "edit": false,
+    "hits": 1,
+    "kind": "interval",
+    "size": 32,
+    "table": 3
+  },
+  {
+    "d": "0326236",
+    "edit": false,
+    "hits": 1,
+    "kind": "interval",
+    "size": 18,
+    "table": 4
+  },
+  {
+    "d": "0328819",
+    "edit": false,
+    "hits": 1,
+    "kind": "interval",
+    "size": 30,
+    "table": 4
+  },
+  {
+    "d": "0331466",
+    "edit": false,
+    "hits": 2,
+    "kind": "interval",
+    "size": 33,
+    "table": 3
+  },
+  {
+    "d": "0357626",
+    "edit": false,
+    "hits": 1,
+    "kind": "interval",
+    "size": 39,
+    "table": 7
+  },
+  {
+    "d": "0337190",
+    "edit": false,
+    "hits": 1,
+    "kind": "interval",
+    "size": 19,
+    "table": 2
+  },
+  {
+    "d": "0337919",
+    "edit": false,
+    "hits": 1,
+    "kind": "interval",
+    "size": 30,
+    "table": 3
+  },
+  {
+    "d": "0357043",
+    "edit": false,
+    "hits": 1,
+    "kind": "interval",
+    "size": 28,
+    "table": 4
+  },
+  {
+    "d": "0275700",
+    "edit": false,
+    "hits": 2,
+    "kind": "percentage",
+    "size": 21,
+    "table": 1
+  },
+  {
+    "d": "0326749",
+    "edit": false,
+    "hits": 1,
+    "kind": "percentage",
+    "size": 31,
+    "table": 1
+  },
+  {
+    "d": "0331624",
+    "edit": false,
+    "hits": 1,
+    "kind": "percentage",
+    "size": 17,
+    "table": 4
+  },
+  {
+    "d": "0337715",
+    "edit": false,
+    "hits": 2,
+    "kind": "percentage",
+    "size": 32,
+    "table": 1
+  },
+  {
+    "d": "0338436",
+    "edit": false,
+    "hits": 2,
+    "kind": "percentage",
+    "size": 14,
+    "table": 2
+  },
+  {
+    "d": "0339116",
+    "edit": false,
+    "hits": 1,
+    "kind": "percentage",
+    "size": 23,
+    "table": 1
+  },
+  {
+    "d": "0315400",
+    "edit": true,
+    "hits": 0,
+    "kind": "interval",
+    "size": 28,
+    "table": 3
+  },
+  {
+    "d": "0334418",
+    "edit": true,
+    "hits": 0,
+    "kind": "interval",
+    "size": 34,
+    "table": 3
+  },
+  {
+    "d": "0316483",
+    "edit": true,
+    "hits": 0,
+    "kind": "interval",
+    "size": 24,
+    "table": 6
+  },
+  {
+    "d": "0334855",
+    "edit": true,
+    "hits": 0,
+    "kind": "percentage",
+    "size": 23,
+    "table": 1
+  },
+  {
+    "d": "0330034",
+    "edit": true,
+    "hits": 0,
+    "kind": "percentage",
+    "size": 14,
+    "table": 2
+  },
+  {
+    "d": "0299964",
+    "edit": false,
+    "hits": 0,
+    "kind": "interval",
+    "matched": "0304903",
+    "size": 24,
+    "table": 4
+  },
+  {
+    "d": "0314140",
+    "edit": false,
+    "hits": 0,
+    "kind": "interval",
+    "matched": "0308634",
+    "size": 19,
+    "table": 6
+  },
+  {
+    "d": "0301410",
+    "edit": false,
+    "hits": 0,
+    "kind": "interval",
+    "matched": "0310225",
+    "size": 27,
+    "table": 6
+  },
+  {
+    "d": "0300726",
+    "edit": false,
+    "hits": 0,
+    "kind": "interval",
+    "matched": "0313996",
+    "size": 76,
+    "table": 6
+  },
+  {
+    "d": "0310373",
+    "edit": false,
+    "hits": 0,
+    "kind": "interval",
+    "matched": "0315121",
+    "size": 40,
+    "table": 4
+  },
+  {
+    "d": "0322694",
+    "edit": false,
+    "hits": 0,
+    "kind": "interval",
+    "matched": "0319432",
+    "size": 51,
+    "table": 3
+  },
+  {
+    "d": "0334255",
+    "edit": false,
+    "hits": 0,
+    "kind": "interval",
+    "matched": "0323387",
+    "size": 27,
+    "table": 3
+  },
+  {
+    "d": "0333901",
+    "edit": false,
+    "hits": 0,
+    "kind": "interval",
+    "matched": "0326236",
+    "size": 16,
+    "table": 2
+  },
+  {
+    "d": "0313431",
+    "edit": false,
+    "hits": 0,
+    "kind": "interval",
+    "matched": "0328819",
+    "size": 28,
+    "table": 4
+  },
+  {
+    "d": "0335643",
+    "edit": false,
+    "hits": 0,
+    "kind": "interval",
+    "matched": "0331466",
+    "size": 24,
+    "table": 4
+  },
+  {
+    "d": "0353173",
+    "edit": false,
+    "hits": 0,
+    "kind": "interval",
+    "matched": "0357626",
+    "size": 22,
+    "table": 5
+  },
+  {
+    "d": "0327801",
+    "edit": false,
+    "hits": 0,
+    "kind": "interval",
+    "matched": "0337190",
+    "size": 15,
+    "table": 2
+  },
+  {
+    "d": "0312640",
+    "edit": false,
+    "hits": 0,
+    "kind": "interval",
+    "matched": "0337919",
+    "size": 37,
+    "table": 2
+  },
+  {
+    "d": "0350131",
+    "edit": false,
+    "hits": 0,
+    "kind": "interval",
+    "matched": "0357043",
+    "size": 24,
+    "table": 4
+  },
+  {
+    "d": "0338092",
+    "edit": false,
+    "hits": 0,
+    "kind": "percentage",
+    "matched": "0275700",
+    "size": 26,
+    "table": 4
+  },
+  {
+    "d": "0337950",
+    "edit": false,
+    "hits": 0,
+    "kind": "percentage",
+    "matched": "0326749",
+    "size": 51,
+    "table": 1
+  },
+  {
+    "d": "0337809",
+    "edit": false,
+    "hits": 0,
+    "kind": "percentage",
+    "matched": "0331624",
+    "size": 19,
+    "table": 2
+  },
+  {
+    "d": "0311585",
+    "edit": false,
+    "hits": 0,
+    "kind": "percentage",
+    "matched": "0337715",
+    "size": 14,
+    "table": 2
+  },
+  {
+    "d": "0337531",
+    "edit": false,
+    "hits": 0,
+    "kind": "percentage",
+    "matched": "0338436",
+    "size": 11,
+    "table": 2
+  },
+  {
+    "d": "0325004",
+    "edit": false,
+    "hits": 0,
+    "kind": "percentage",
+    "matched": "0339116",
+    "size": 35,
+    "table": 1
+  },
+  {
+    "d": "0307104",
+    "edit": false,
+    "hits": 0,
+    "kind": "interval",
+    "matched": "0315400",
+    "size": 20,
+    "table": 3
+  },
+  {
+    "d": "0324758",
+    "edit": false,
+    "hits": 0,
+    "kind": "interval",
+    "matched": "0334418",
+    "size": 41,
+    "table": 2
+  },
+  {
+    "d": "0336409",
+    "edit": false,
+    "hits": 0,
+    "kind": "interval",
+    "matched": "0316483",
+    "size": 30,
+    "table": 7
+  },
+  {
+    "d": "0334827",
+    "edit": false,
+    "hits": 0,
+    "kind": "percentage",
+    "matched": "0334855",
+    "size": 32,
+    "table": 1
+  },
+  {
+    "d": "0305263",
+    "edit": false,
+    "hits": 0,
+    "kind": "percentage",
+    "matched": "0330034",
+    "size": 13,
+    "table": 2
+  }
+]
